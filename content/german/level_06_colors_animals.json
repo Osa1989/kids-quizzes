@@ -1,0 +1,179 @@
+{
+  "id": "german-06-colors-animals",
+  "category": "german",
+  "order": 6,
+  "title": "Farben & Tiere",
+  "subtitle": "Erkenne bunte Farben und lustige Tiere!",
+  "age_range": "3-5",
+  "icon": "🎨",
+  "theme_color": "#EC4899",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Welche Farbe siehst du?",
+      "speak_text": "rot",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🔴",
+      "options": [
+        { "id": "rot", "label": "rot" },
+        { "id": "blau", "label": "blau" },
+        { "id": "gelb", "label": "gelb" }
+      ],
+      "correct_id": "rot",
+      "hint": "Wie eine Feuerwehr oder Erdbeere: rot!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Welche Farbe siehst du?",
+      "speak_text": "blau",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🔵",
+      "options": [
+        { "id": "gruen", "label": "grün" },
+        { "id": "blau", "label": "blau" },
+        { "id": "rot", "label": "rot" }
+      ],
+      "correct_id": "blau",
+      "hint": "Wie der Himmel und das Meer: blau!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Welche Farbe siehst du?",
+      "speak_text": "grün",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🟢",
+      "options": [
+        { "id": "gelb", "label": "gelb" },
+        { "id": "rot", "label": "rot" },
+        { "id": "gruen", "label": "grün" }
+      ],
+      "correct_id": "gruen",
+      "hint": "Wie Gras und Blätter: grün!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Welche Farbe siehst du?",
+      "speak_text": "gelb",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🟡",
+      "options": [
+        { "id": "gelb", "label": "gelb" },
+        { "id": "blau", "label": "blau" },
+        { "id": "gruen", "label": "grün" }
+      ],
+      "correct_id": "gelb",
+      "hint": "Wie die Sonne und eine Banane: gelb!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Welches Tier ist das?",
+      "speak_text": "der Elefant",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐘",
+      "options": [
+        { "id": "elefant", "label": "der Elefant" },
+        { "id": "baer", "label": "der Bär" },
+        { "id": "frosch", "label": "der Frosch" },
+        { "id": "vogel", "label": "der Vogel" }
+      ],
+      "correct_id": "elefant",
+      "hint": "Er hat einen langen Rüssel: der Elefant!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Welches Tier ist das?",
+      "speak_text": "der Bär",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐻",
+      "options": [
+        { "id": "pferd", "label": "das Pferd" },
+        { "id": "baer", "label": "der Bär" },
+        { "id": "ente", "label": "die Ente" },
+        { "id": "frosch", "label": "der Frosch" }
+      ],
+      "correct_id": "baer",
+      "hint": "Kuschelig und stark: der Bär!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Welches Tier ist das?",
+      "speak_text": "der Frosch",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐸",
+      "options": [
+        { "id": "ente", "label": "die Ente" },
+        { "id": "vogel", "label": "der Vogel" },
+        { "id": "frosch", "label": "der Frosch" },
+        { "id": "baer", "label": "der Bär" }
+      ],
+      "correct_id": "frosch",
+      "hint": "Quak! Er hüpft am Teich: der Frosch!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Welches Tier ist das?",
+      "speak_text": "die Ente",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦆",
+      "options": [
+        { "id": "ente", "label": "die Ente" },
+        { "id": "pferd", "label": "das Pferd" },
+        { "id": "elefant", "label": "der Elefant" },
+        { "id": "frosch", "label": "der Frosch" }
+      ],
+      "correct_id": "ente",
+      "hint": "Sie schwimmt auf dem See: die Ente!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Welches Tier ist das?",
+      "speak_text": "das Pferd",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐴",
+      "options": [
+        { "id": "baer", "label": "der Bär" },
+        { "id": "vogel", "label": "der Vogel" },
+        { "id": "elefant", "label": "der Elefant" },
+        { "id": "pferd", "label": "das Pferd" }
+      ],
+      "correct_id": "pferd",
+      "hint": "Es galoppiert über die Wiese: das Pferd!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Welches Tier ist das?",
+      "speak_text": "der Vogel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐦",
+      "options": [
+        { "id": "frosch", "label": "der Frosch" },
+        { "id": "vogel", "label": "der Vogel" },
+        { "id": "ente", "label": "die Ente" },
+        { "id": "pferd", "label": "das Pferd" }
+      ],
+      "correct_id": "vogel",
+      "hint": "Piep, piep! Er fliegt hoch am Himmel: der Vogel!"
+    }
+  ]
+}

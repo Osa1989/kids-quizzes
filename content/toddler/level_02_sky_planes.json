@@ -1,0 +1,115 @@
+{
+  "id": "toddler-02-sky-planes",
+  "category": "toddler",
+  "order": 2,
+  "title": "Flugzeuge & Raketen",
+  "subtitle": "Baue Flugzeuge, Boote und Züge!",
+  "age_range": "1-3",
+  "icon": "✈️",
+  "theme_color": "#0EA5E9",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "vehicle_builder",
+      "prompt": "Baue das Flugzeug!",
+      "speak_text": "Wusch! Baue das Flugzeug!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "plane",
+      "vehicle_name": "Flugzeug",
+      "parts": [
+        { "id": "fuselage", "slot_id": "body", "part_kind": "plane_body", "label": "Rumpf", "color": "#38BDF8" },
+        { "id": "wings", "slot_id": "wings", "part_kind": "wings", "label": "Flügel", "color": "#0284C7" },
+        { "id": "tail", "slot_id": "tail", "part_kind": "tail", "label": "Leitwerk", "color": "#F59E0B" },
+        { "id": "propeller", "slot_id": "propeller", "part_kind": "propeller", "label": "Propeller", "color": "#EF4444" }
+      ],
+      "hint": "Der Propeller dreht sich ganz vorne am Flugzeug!"
+    },
+    {
+      "id": "q2",
+      "type": "vehicle_builder",
+      "prompt": "Baue den Hubschrauber!",
+      "speak_text": "Baue den Hubschrauber!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "helicopter",
+      "vehicle_name": "Hubschrauber",
+      "parts": [
+        { "id": "cabin", "slot_id": "body", "part_kind": "heli_body", "label": "Kabine", "color": "#10B981" },
+        { "id": "rotor", "slot_id": "rotor", "part_kind": "rotor", "label": "Rotor", "color": "#F59E0B" },
+        { "id": "tail", "slot_id": "tail", "part_kind": "heli_tail", "label": "Heck", "color": "#059669" },
+        { "id": "skids", "slot_id": "skids", "part_kind": "skids", "label": "Kufen", "color": "#475569" }
+      ],
+      "hint": "Der große Rotor kommt ganz nach oben!"
+    },
+    {
+      "id": "q3",
+      "type": "vehicle_builder",
+      "prompt": "Baue die Rakete!",
+      "speak_text": "3, 2, 1 – Start! Baue die Rakete!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "rocket",
+      "vehicle_name": "Rakete",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "rocket_body", "label": "Körper", "color": "#F8FAFC" },
+        { "id": "nose", "slot_id": "nose", "part_kind": "rocket_nose", "label": "Spitze", "color": "#EF4444" },
+        { "id": "window", "slot_id": "window", "part_kind": "round_window", "label": "Fenster", "color": "#38BDF8" },
+        { "id": "fins", "slot_id": "fins", "part_kind": "rocket_fins", "label": "Flossen", "color": "#F59E0B" }
+      ],
+      "hint": "Die rote Spitze gehört ganz nach oben!"
+    },
+    {
+      "id": "q4",
+      "type": "vehicle_builder",
+      "prompt": "Baue das Segelboot!",
+      "speak_text": "Ahoi! Baue das Segelboot!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "boat",
+      "vehicle_name": "Segelboot",
+      "parts": [
+        { "id": "hull", "slot_id": "hull", "part_kind": "boat_hull", "label": "Rumpf", "color": "#B45309" },
+        { "id": "sail", "slot_id": "sail", "part_kind": "sail", "label": "Segel", "color": "#F8FAFC" },
+        { "id": "flag", "slot_id": "flag", "part_kind": "flag", "label": "Fahne", "color": "#EF4444" }
+      ],
+      "hint": "Das weiße Segel fängt den Wind!"
+    },
+    {
+      "id": "q5",
+      "type": "vehicle_builder",
+      "prompt": "Baue die Eisenbahn!",
+      "speak_text": "Tschu, tschu! Baue die Eisenbahn!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "train",
+      "vehicle_name": "Eisenbahn",
+      "parts": [
+        { "id": "engine", "slot_id": "body", "part_kind": "train_body", "label": "Lok", "color": "#7C3AED" },
+        { "id": "cab", "slot_id": "cab", "part_kind": "train_cab", "label": "Führerhaus", "color": "#EC4899" },
+        { "id": "chimney", "slot_id": "chimney", "part_kind": "chimney", "label": "Schornstein", "color": "#1E293B" },
+        { "id": "w1", "slot_id": "wheel_left", "part_kind": "wheel", "label": "Rad", "color": "#F59E0B" },
+        { "id": "w2", "slot_id": "wheel_right", "part_kind": "wheel", "label": "Rad", "color": "#F59E0B" }
+      ],
+      "hint": "Aus dem Schornstein kommt Dampf!"
+    },
+    {
+      "id": "q6",
+      "type": "vehicle_builder",
+      "prompt": "Baue den schnellen Jet!",
+      "speak_text": "Baue den schnellen Jet!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "jet",
+      "vehicle_name": "Jet",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "jet_body", "label": "Rumpf", "color": "#6366F1" },
+        { "id": "cockpit", "slot_id": "cockpit", "part_kind": "cockpit", "label": "Cockpit", "color": "#38BDF8" },
+        { "id": "wings", "slot_id": "wings", "part_kind": "wings", "label": "Flügel", "color": "#4F46E5" },
+        { "id": "tail", "slot_id": "tail", "part_kind": "tail", "label": "Heckflosse", "color": "#F43F5E" }
+      ],
+      "hint": "Setze das Cockpit oben ein und die Flügel an die Seite!"
+    }
+  ]
+}

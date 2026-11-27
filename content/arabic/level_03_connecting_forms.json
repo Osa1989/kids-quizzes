@@ -1,0 +1,517 @@
+{
+  "id": "arabic-03-connecting-forms",
+  "category": "arabic",
+  "order": 3,
+  "title": "أَشْكَالُ الْحُرُوف (٢٨ حَرْفًا)",
+  "subtitle": "تَعَرَّفْ عَلَى شَكْلِ كُلِّ حَرْفٍ دَاخِلَ الْكَلِمَة!",
+  "age_range": "5-7",
+  "icon": "🔗",
+  "theme_color": "#8B5CF6",
+  "rtl": true,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ أَسَد؟",
+      "speak_text": "أَسَد",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🦁",
+      "highlight_word": "أَسَد",
+      "options": [
+        { "id": "alif", "label": "أ" },
+        { "id": "lam", "label": "ل" },
+        { "id": "dal", "label": "د" },
+        { "id": "ra", "label": "ر" }
+      ],
+      "correct_id": "alif",
+      "hint": "الْأَلِفُ (أ) لَا يَتَّصِلُ بِالْحَرْفِ الَّذِي بَعْدَهُ"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ب) فِي أَوَّلِ كَلِمَةِ بَيْت؟",
+      "speak_text": "بَيْت",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🏠",
+      "highlight_word": "بَيْت",
+      "options": [
+        { "id": "initial", "label": "بـ" },
+        { "id": "medial", "label": "ـبـ" },
+        { "id": "final", "label": "ـب" },
+        { "id": "isolated", "label": "ب" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْبَاءُ فِي أَوَّلِ الْكَلِمَةِ تَمُدُّ يَدًا وَاحِدَة: بـ"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ت) فِي أَوَّلِ كَلِمَةِ تُفَّاح؟",
+      "speak_text": "تُفَّاح",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🍎",
+      "highlight_word": "تُفَّاح",
+      "options": [
+        { "id": "medial", "label": "ـتـ" },
+        { "id": "initial", "label": "تـ" },
+        { "id": "final", "label": "ـت" },
+        { "id": "isolated", "label": "ت" }
+      ],
+      "correct_id": "initial",
+      "hint": "التَّاءُ فِي أَوَّلِ الْكَلِمَةِ تُكْتَبُ: تـ"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ث) فِي أَوَّلِ كَلِمَةِ ثَعْلَب؟",
+      "speak_text": "ثَعْلَب",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🦊",
+      "highlight_word": "ثَعْلَب",
+      "options": [
+        { "id": "final", "label": "ـث" },
+        { "id": "medial", "label": "ـثـ" },
+        { "id": "initial", "label": "ثـ" },
+        { "id": "isolated", "label": "ث" }
+      ],
+      "correct_id": "initial",
+      "hint": "الثَّاءُ فِي أَوَّلِ الْكَلِمَةِ: ثـ"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ج) فِي أَوَّلِ كَلِمَةِ جَمَل؟",
+      "speak_text": "جَمَل",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐪",
+      "highlight_word": "جَمَل",
+      "options": [
+        { "id": "initial", "label": "جـ" },
+        { "id": "medial", "label": "ـجـ" },
+        { "id": "final", "label": "ـج" },
+        { "id": "isolated", "label": "ج" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْجِيمُ فِي أَوَّلِ الْكَلِمَةِ تُكْتَبُ: جـ"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ح) فِي أَوَّلِ كَلِمَةِ حِصَان؟",
+      "speak_text": "حِصَان",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐴",
+      "highlight_word": "حِصَان",
+      "options": [
+        { "id": "medial", "label": "ـحـ" },
+        { "id": "initial", "label": "حـ" },
+        { "id": "final", "label": "ـح" },
+        { "id": "isolated", "label": "ح" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْحَاءُ فِي أَوَّلِ الْكَلِمَةِ: حـ"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (خ) فِي أَوَّلِ كَلِمَةِ خَرُوف؟",
+      "speak_text": "خَرُوف",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐑",
+      "highlight_word": "خَرُوف",
+      "options": [
+        { "id": "final", "label": "ـخ" },
+        { "id": "initial", "label": "خـ" },
+        { "id": "medial", "label": "ـخـ" },
+        { "id": "isolated", "label": "خ" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْخَاءُ فِي أَوَّلِ الْكَلِمَةِ: خـ"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (د) فِي آخِرِ كَلِمَةِ يَد؟",
+      "speak_text": "يَد",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🖐️",
+      "highlight_word": "يَد",
+      "options": [
+        { "id": "final", "label": "ـد" },
+        { "id": "isolated", "label": "د" },
+        { "id": "ra", "label": "ـر" },
+        { "id": "dhal", "label": "ـذ" }
+      ],
+      "correct_id": "final",
+      "hint": "الدَّالُ تَتَّصِلُ مِنَ الْيَمِينِ فَقَط: ـد"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ ذُرَة؟",
+      "speak_text": "ذُرَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌽",
+      "highlight_word": "ذُرَة",
+      "options": [
+        { "id": "dal", "label": "د" },
+        { "id": "dhal", "label": "ذ" },
+        { "id": "zay", "label": "ز" },
+        { "id": "ra", "label": "ر" }
+      ],
+      "correct_id": "dhal",
+      "hint": "الذَّالُ (ذ) لَا يَتَّصِلُ بِالْحَرْفِ الَّذِي بَعْدَهُ"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ر) فِي آخِرِ كَلِمَةِ قَمَر؟",
+      "speak_text": "قَمَر",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌙",
+      "highlight_word": "قَمَر",
+      "options": [
+        { "id": "isolated", "label": "ر" },
+        { "id": "final", "label": "ـر" },
+        { "id": "zay", "label": "ـز" },
+        { "id": "dal", "label": "ـد" }
+      ],
+      "correct_id": "final",
+      "hint": "الرَّاءُ تَتَّصِلُ بِالْمِيمِ قَبْلَهَا: ـر"
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ز) فِي آخِرِ كَلِمَةِ خُبْز؟",
+      "speak_text": "خُبْز",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🍞",
+      "highlight_word": "خُبْز",
+      "options": [
+        { "id": "ra", "label": "ـر" },
+        { "id": "isolated", "label": "ز" },
+        { "id": "final", "label": "ـز" },
+        { "id": "dhal", "label": "ـذ" }
+      ],
+      "correct_id": "final",
+      "hint": "الزَّايُ يَتَّصِلُ بِالْبَاءِ قَبْلَهُ: ـز"
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (س) فِي أَوَّلِ كَلِمَةِ سَمَكَة؟",
+      "speak_text": "سَمَكَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐟",
+      "highlight_word": "سَمَكَة",
+      "options": [
+        { "id": "initial", "label": "سـ" },
+        { "id": "medial", "label": "ـسـ" },
+        { "id": "final", "label": "ـس" },
+        { "id": "isolated", "label": "س" }
+      ],
+      "correct_id": "initial",
+      "hint": "السِّينُ فِي أَوَّلِ الْكَلِمَةِ تُكْتَبُ: سـ"
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ش) فِي أَوَّلِ كَلِمَةِ شَمْس؟",
+      "speak_text": "شَمْس",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "☀️",
+      "highlight_word": "شَمْس",
+      "options": [
+        { "id": "medial", "label": "ـشـ" },
+        { "id": "initial", "label": "شـ" },
+        { "id": "final", "label": "ـش" },
+        { "id": "isolated", "label": "ش" }
+      ],
+      "correct_id": "initial",
+      "hint": "الشِّينُ فِي أَوَّلِ الْكَلِمَةِ: شـ"
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ص) فِي أَوَّلِ كَلِمَةِ صَارُوخ؟",
+      "speak_text": "صَارُوخ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🚀",
+      "highlight_word": "صَارُوخ",
+      "options": [
+        { "id": "final", "label": "ـص" },
+        { "id": "medial", "label": "ـصـ" },
+        { "id": "initial", "label": "صـ" },
+        { "id": "isolated", "label": "ص" }
+      ],
+      "correct_id": "initial",
+      "hint": "الصَّادُ فِي أَوَّلِ الْكَلِمَةِ: صـ"
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ض) فِي أَوَّلِ كَلِمَةِ ضِفْدَع؟",
+      "speak_text": "ضِفْدَع",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐸",
+      "highlight_word": "ضِفْدَع",
+      "options": [
+        { "id": "initial", "label": "ضـ" },
+        { "id": "medial", "label": "ـضـ" },
+        { "id": "final", "label": "ـض" },
+        { "id": "isolated", "label": "ض" }
+      ],
+      "correct_id": "initial",
+      "hint": "الضَّادُ فِي أَوَّلِ الْكَلِمَةِ: ضـ"
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ط) فِي أَوَّلِ كَلِمَةِ طَائِرَة؟",
+      "speak_text": "طَائِرَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "✈️",
+      "highlight_word": "طَائِرَة",
+      "options": [
+        { "id": "medial", "label": "ـطـ" },
+        { "id": "initial", "label": "طـ" },
+        { "id": "final", "label": "ـط" },
+        { "id": "isolated", "label": "ط" }
+      ],
+      "correct_id": "initial",
+      "hint": "الطَّاءُ فِي أَوَّلِ الْكَلِمَةِ: طـ"
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ظ) فِي أَوَّلِ كَلِمَةِ ظَرْف؟",
+      "speak_text": "ظَرْف",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "✉️",
+      "highlight_word": "ظَرْف",
+      "options": [
+        { "id": "final", "label": "ـظ" },
+        { "id": "initial", "label": "ظـ" },
+        { "id": "medial", "label": "ـظـ" },
+        { "id": "isolated", "label": "ظ" }
+      ],
+      "correct_id": "initial",
+      "hint": "الظَّاءُ فِي أَوَّلِ الْكَلِمَةِ: ظـ"
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ع) فِي أَوَّلِ كَلِمَةِ عَيْن؟",
+      "speak_text": "عَيْن",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "👁️",
+      "highlight_word": "عَيْن",
+      "options": [
+        { "id": "initial", "label": "عـ" },
+        { "id": "medial", "label": "ـعـ" },
+        { "id": "final", "label": "ـع" },
+        { "id": "isolated", "label": "ع" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْعَيْنُ فِي أَوَّلِ الْكَلِمَةِ: عـ"
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (غ) فِي أَوَّلِ كَلِمَةِ غَزَال؟",
+      "speak_text": "غَزَال",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🦌",
+      "highlight_word": "غَزَال",
+      "options": [
+        { "id": "medial", "label": "ـغـ" },
+        { "id": "final", "label": "ـغ" },
+        { "id": "initial", "label": "غـ" },
+        { "id": "isolated", "label": "غ" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْغَيْنُ فِي أَوَّلِ الْكَلِمَةِ: غـ"
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ف) فِي أَوَّلِ كَلِمَةِ فِيل؟",
+      "speak_text": "فِيل",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐘",
+      "highlight_word": "فِيل",
+      "options": [
+        { "id": "initial", "label": "فـ" },
+        { "id": "medial", "label": "ـفـ" },
+        { "id": "final", "label": "ـف" },
+        { "id": "isolated", "label": "ف" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْفَاءُ فِي أَوَّلِ الْكَلِمَةِ: فـ"
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ق) فِي أَوَّلِ كَلِمَةِ قَلَم؟",
+      "speak_text": "قَلَم",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "✏️",
+      "highlight_word": "قَلَم",
+      "options": [
+        { "id": "medial", "label": "ـقـ" },
+        { "id": "initial", "label": "قـ" },
+        { "id": "final", "label": "ـق" },
+        { "id": "isolated", "label": "ق" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْقَافُ فِي أَوَّلِ الْكَلِمَةِ: قـ"
+    },
+    {
+      "id": "q22",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ك) فِي أَوَّلِ كَلِمَةِ كِتَاب؟",
+      "speak_text": "كِتَاب",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "📖",
+      "highlight_word": "كِتَاب",
+      "options": [
+        { "id": "medial", "label": "ـكـ" },
+        { "id": "initial", "label": "كـ" },
+        { "id": "final", "label": "ـك" },
+        { "id": "isolated", "label": "ك" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْكَافُ فِي أَوَّلِ الْكَلِمَةِ تُكْتَبُ: كـ"
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ل) فِي أَوَّلِ كَلِمَةِ لَيْمُون؟",
+      "speak_text": "لَيْمُون",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🍋",
+      "highlight_word": "لَيْمُون",
+      "options": [
+        { "id": "final", "label": "ـل" },
+        { "id": "medial", "label": "ـلـ" },
+        { "id": "initial", "label": "لـ" },
+        { "id": "isolated", "label": "ل" }
+      ],
+      "correct_id": "initial",
+      "hint": "اللَّامُ فِي أَوَّلِ الْكَلِمَةِ: لـ"
+    },
+    {
+      "id": "q24",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (م) فِي وَسَطِ كَلِمَةِ شَمْس؟",
+      "speak_text": "شَمْس",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "☀️",
+      "highlight_word": "شَمْس",
+      "options": [
+        { "id": "initial", "label": "مـ" },
+        { "id": "medial", "label": "ـمـ" },
+        { "id": "final", "label": "ـم" },
+        { "id": "isolated", "label": "م" }
+      ],
+      "correct_id": "medial",
+      "hint": "الْمِيمُ فِي وَسَطِ الْكَلِمَةِ تَمُدُّ يَدَيْن: ـمـ"
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ن) فِي أَوَّلِ كَلِمَةِ نَحْلَة؟",
+      "speak_text": "نَحْلَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐝",
+      "highlight_word": "نَحْلَة",
+      "options": [
+        { "id": "initial", "label": "نـ" },
+        { "id": "medial", "label": "ـنـ" },
+        { "id": "final", "label": "ـن" },
+        { "id": "isolated", "label": "ن" }
+      ],
+      "correct_id": "initial",
+      "hint": "النُّونُ فِي أَوَّلِ الْكَلِمَةِ: نـ"
+    },
+    {
+      "id": "q26",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ه) فِي أَوَّلِ كَلِمَةِ هِلَال؟",
+      "speak_text": "هِلَال",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌙",
+      "highlight_word": "هِلَال",
+      "options": [
+        { "id": "final", "label": "ـه" },
+        { "id": "medial", "label": "ـهـ" },
+        { "id": "initial", "label": "هـ" },
+        { "id": "isolated", "label": "ه" }
+      ],
+      "correct_id": "initial",
+      "hint": "الْهَاءُ فِي أَوَّلِ الْكَلِمَةِ تُكْتَبُ: هـ"
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (و) فِي وَسَطِ كَلِمَةِ مَوْز؟",
+      "speak_text": "مَوْز",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🍌",
+      "highlight_word": "مَوْز",
+      "options": [
+        { "id": "connected", "label": "ـو" },
+        { "id": "isolated", "label": "و" },
+        { "id": "ra", "label": "ـر" },
+        { "id": "fa", "label": "ـفـ" }
+      ],
+      "correct_id": "connected",
+      "hint": "الْوَاوُ يَتَّصِلُ بِالْحَرْفِ قَبْلَهُ فَقَط: ـو"
+    },
+    {
+      "id": "q28",
+      "type": "multiple_choice",
+      "prompt": "مَا شَكْلُ حَرْفِ (ي) فِي وَسَطِ كَلِمَةِ بَيْت؟",
+      "speak_text": "بَيْت",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🏠",
+      "highlight_word": "بَيْت",
+      "options": [
+        { "id": "initial", "label": "يـ" },
+        { "id": "medial", "label": "ـيـ" },
+        { "id": "final", "label": "ـي" },
+        { "id": "isolated", "label": "ي" }
+      ],
+      "correct_id": "medial",
+      "hint": "الْيَاءُ فِي وَسَطِ الْكَلِمَةِ تَحْتَهَا نُقْطَتَانِ وَتَمُدُّ يَدَيْن: ـيـ"
+    }
+  ]
+}

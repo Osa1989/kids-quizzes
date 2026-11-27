@@ -1,0 +1,133 @@
+{
+  "id": "math-01-counting-1-10",
+  "category": "math",
+  "order": 1,
+  "title": "Zählen von 1 bis 10",
+  "subtitle": "Wie viele siehst du? Zähle genau!",
+  "age_range": "3-5",
+  "icon": "🔢",
+  "theme_color": "#F59E0B",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "visual_count",
+      "prompt": "Wie viele Bären siehst du?",
+      "speak_text": "Wie viele Bären siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🐻", "count": 1 }],
+      "choices": [1, 2, 3],
+      "correct_answer": 1,
+      "hint": "Zähle mit dem Finger: eins!"
+    },
+    {
+      "id": "q2",
+      "type": "visual_count",
+      "prompt": "Wie viele Äpfel siehst du?",
+      "speak_text": "Wie viele Äpfel siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🍎", "count": 2 }],
+      "choices": [1, 2, 3],
+      "correct_answer": 2,
+      "hint": "Eins, zwei Äpfel!"
+    },
+    {
+      "id": "q3",
+      "type": "visual_count",
+      "prompt": "Wie viele Sterne siehst du?",
+      "speak_text": "Wie viele Sterne siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "⭐", "count": 3 }],
+      "choices": [2, 3, 4],
+      "correct_answer": 3,
+      "hint": "Eins, zwei, drei Sterne!"
+    },
+    {
+      "id": "q4",
+      "type": "visual_count",
+      "prompt": "Wie viele Luftballons siehst du?",
+      "speak_text": "Wie viele Luftballons siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🎈", "count": 4 }],
+      "choices": [3, 4, 5, 6],
+      "correct_answer": 4,
+      "hint": "Zähle langsam bis vier!"
+    },
+    {
+      "id": "q5",
+      "type": "visual_count",
+      "prompt": "Wie viele Fische siehst du?",
+      "speak_text": "Wie viele Fische siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🐟", "count": 5 }],
+      "choices": [4, 5, 6, 7],
+      "correct_answer": 5,
+      "hint": "So viele Finger wie an einer Hand: fünf!"
+    },
+    {
+      "id": "q6",
+      "type": "visual_count",
+      "prompt": "Wie viele Erdbeeren siehst du?",
+      "speak_text": "Wie viele Erdbeeren siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🍓", "count": 6 }],
+      "choices": [5, 6, 7, 8],
+      "correct_answer": 6,
+      "hint": "Fünf und noch eins dazu sind sechs!"
+    },
+    {
+      "id": "q7",
+      "type": "visual_count",
+      "prompt": "Wie viele Schmetterlinge siehst du?",
+      "speak_text": "Wie viele Schmetterlinge siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🦋", "count": 7 }],
+      "choices": [5, 6, 7, 8],
+      "correct_answer": 7,
+      "hint": "Zähle Reihe für Reihe: sieben!"
+    },
+    {
+      "id": "q8",
+      "type": "visual_count",
+      "prompt": "Wie viele Autos siehst du?",
+      "speak_text": "Wie viele Autos siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🚗", "count": 8 }],
+      "choices": [6, 7, 8, 9],
+      "correct_answer": 8,
+      "hint": "Es sind acht Autos!"
+    },
+    {
+      "id": "q9",
+      "type": "visual_count",
+      "prompt": "Wie viele Blumen siehst du?",
+      "speak_text": "Wie viele Blumen siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🌸", "count": 9 }],
+      "choices": [7, 8, 9, 10],
+      "correct_answer": 9,
+      "hint": "Fast zehn – genau neun Blumen!"
+    },
+    {
+      "id": "q10",
+      "type": "visual_count",
+      "prompt": "Wie viele Kekse siehst du?",
+      "speak_text": "Wie viele Kekse siehst du?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [{ "icon": "🍪", "count": 10 }],
+      "choices": [7, 8, 9, 10],
+      "correct_answer": 10,
+      "hint": "So viele Finger wie an beiden Händen: zehn!"
+    }
+  ]
+}

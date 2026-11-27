@@ -1,0 +1,173 @@
+{
+  "id": "arabic-08-sun-moon-letters",
+  "category": "arabic",
+  "order": 8,
+  "title": "اللَّامُ الشَّمْسِيَّةُ وَالْقَمَرِيَّة",
+  "subtitle": "صَنِّفِ الْكَلِمَاتِ إِلَى شَمْسِيَّةٍ أَوْ قَمَرِيَّة!",
+  "age_range": "6-8",
+  "icon": "☀️",
+  "theme_color": "#D97706",
+  "rtl": true,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الشَّمْس",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "☀️",
+      "display_word": "الشَّمْس",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "sun",
+      "hint": "اللَّامُ لَا تُنْطَقُ وَعَلَى الشِّينِ شَدَّة: شَمْسِيَّة!"
+    },
+    {
+      "id": "q2",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الْقَمَر",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌙",
+      "display_word": "الْقَمَر",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "moon",
+      "hint": "نَنْطِقُ اللَّامَ وَعَلَيْهَا سُكُون: قَمَرِيَّة!"
+    },
+    {
+      "id": "q3",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "التُّفَّاحَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🍎",
+      "display_word": "التُّفَّاحَة",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "sun",
+      "hint": "حَرْفُ التَّاءِ حَرْفٌ شَمْسِيّ: التُّفَّاحَة!"
+    },
+    {
+      "id": "q4",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الْبَيْت",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🏠",
+      "display_word": "الْبَيْت",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "moon",
+      "hint": "حَرْفُ الْبَاءِ حَرْفٌ قَمَرِيّ: الْبَيْت!"
+    },
+    {
+      "id": "q5",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "السَّمَكَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐟",
+      "display_word": "السَّمَكَة",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "sun",
+      "hint": "حَرْفُ السِّينِ شَمْسِيّ: السَّمَكَة!"
+    },
+    {
+      "id": "q6",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الْكِتَاب",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "📖",
+      "display_word": "الْكِتَاب",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "moon",
+      "hint": "نَسْمَعُ صَوْتَ اللَّامِ فِي الْكِتَاب: قَمَرِيَّة!"
+    },
+    {
+      "id": "q7",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "النَّجْمَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "⭐",
+      "display_word": "النَّجْمَة",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "sun",
+      "hint": "حَرْفُ النُّونِ شَمْسِيّ وَعَلَيْهِ شَدَّة: النَّجْمَة!"
+    },
+    {
+      "id": "q8",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الْجَمَل",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐪",
+      "display_word": "الْجَمَل",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "moon",
+      "hint": "حَرْفُ الْجِيمِ قَمَرِيّ: الْجَمَل!"
+    },
+    {
+      "id": "q9",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الدُّبّ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐻",
+      "display_word": "الدُّبّ",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "sun",
+      "hint": "حَرْفُ الدَّالِ شَمْسِيّ: الدُّبّ!"
+    },
+    {
+      "id": "q10",
+      "type": "category_sort",
+      "prompt": "هَلِ اللَّامُ شَمْسِيَّةٌ أَمْ قَمَرِيَّة؟",
+      "speak_text": "الْعَيْن",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "👁️",
+      "display_word": "الْعَيْن",
+      "buckets": [
+        { "id": "sun", "label": "☀️ شَمْسِيَّة", "color": "#F59E0B" },
+        { "id": "moon", "label": "🌙 قَمَرِيَّة", "color": "#4F46E5" }
+      ],
+      "correct_bucket": "moon",
+      "hint": "حَرْفُ الْعَيْنِ قَمَرِيّ: الْعَيْن!"
+    }
+  ]
+}

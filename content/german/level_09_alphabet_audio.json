@@ -1,0 +1,497 @@
+{
+  "id": "german-09-alphabet-audio",
+  "category": "german",
+  "order": 9,
+  "title": "ABC & Umlaute (30 Buchstaben)",
+  "subtitle": "Hör zu und finde alle Buchstaben von A bis Z, Ä, Ö, Ü und ß!",
+  "age_range": "3-6",
+  "icon": "🔤",
+  "theme_color": "#6366F1",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe A?",
+      "speak_text": "A, wie Apfel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎",
+      "options": [
+        { "id": "A", "label": "A a" },
+        { "id": "O", "label": "O o" },
+        { "id": "E", "label": "E e" }
+      ],
+      "correct_id": "A",
+      "hint": "A ist der allererste Buchstabe im Alphabet!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe B?",
+      "speak_text": "B, wie Ball",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⚽",
+      "options": [
+        { "id": "D", "label": "D d" },
+        { "id": "B", "label": "B b" },
+        { "id": "P", "label": "P p" }
+      ],
+      "correct_id": "B",
+      "hint": "B wie Ball hat zwei runde Bäuche!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe C?",
+      "speak_text": "C, wie Clown",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🤡",
+      "options": [
+        { "id": "G", "label": "G g" },
+        { "id": "O", "label": "O o" },
+        { "id": "C", "label": "C c" }
+      ],
+      "correct_id": "C",
+      "hint": "C sieht aus wie ein offener Halbkreis!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe D?",
+      "speak_text": "D, wie Dinosaurier",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦕",
+      "options": [
+        { "id": "D", "label": "D d" },
+        { "id": "B", "label": "B b" },
+        { "id": "O", "label": "O o" }
+      ],
+      "correct_id": "D",
+      "hint": "D wie Dinosaurier!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe E?",
+      "speak_text": "E, wie Elefant",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐘",
+      "options": [
+        { "id": "F", "label": "F f" },
+        { "id": "E", "label": "E e" },
+        { "id": "L", "label": "L l" }
+      ],
+      "correct_id": "E",
+      "hint": "Das große E hat drei Striche nach rechts!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe F?",
+      "speak_text": "F, wie Fisch",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐟",
+      "options": [
+        { "id": "E", "label": "E e" },
+        { "id": "T", "label": "T t" },
+        { "id": "F", "label": "F f" }
+      ],
+      "correct_id": "F",
+      "hint": "Das große F hat zwei Striche oben!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe G?",
+      "speak_text": "G, wie Giraffe",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦒",
+      "options": [
+        { "id": "G", "label": "G g" },
+        { "id": "C", "label": "C c" },
+        { "id": "Q", "label": "Q q" }
+      ],
+      "correct_id": "G",
+      "hint": "G wie Giraffe!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe H?",
+      "speak_text": "H, wie Hund",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐶",
+      "options": [
+        { "id": "N", "label": "N n" },
+        { "id": "H", "label": "H h" },
+        { "id": "K", "label": "K k" }
+      ],
+      "correct_id": "H",
+      "hint": "Das große H sieht aus wie eine kleine Leiter!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe I?",
+      "speak_text": "I, wie Igel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦔",
+      "options": [
+        { "id": "L", "label": "L l" },
+        { "id": "J", "label": "J j" },
+        { "id": "I", "label": "I i" }
+      ],
+      "correct_id": "I",
+      "hint": "Das kleine i hat oben einen kleinen Punkt!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe J?",
+      "speak_text": "J, wie Jacke",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🧥",
+      "options": [
+        { "id": "J", "label": "J j" },
+        { "id": "I", "label": "I i" },
+        { "id": "U", "label": "U u" }
+      ],
+      "correct_id": "J",
+      "hint": "Das J sieht aus wie ein Regenschirm-Griff!"
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe K?",
+      "speak_text": "K, wie Katze",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐱",
+      "options": [
+        { "id": "R", "label": "R r" },
+        { "id": "K", "label": "K k" },
+        { "id": "X", "label": "X x" }
+      ],
+      "correct_id": "K",
+      "hint": "K wie Katze!"
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe L?",
+      "speak_text": "L, wie Löwe",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦁",
+      "options": [
+        { "id": "I", "label": "I i" },
+        { "id": "T", "label": "T t" },
+        { "id": "L", "label": "L l" }
+      ],
+      "correct_id": "L",
+      "hint": "L wie Löwe!"
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe M?",
+      "speak_text": "M, wie Mond",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌙",
+      "options": [
+        { "id": "M", "label": "M m" },
+        { "id": "W", "label": "W w" },
+        { "id": "N", "label": "N n" }
+      ],
+      "correct_id": "M",
+      "hint": "M hat zwei hohe Berge!"
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe N?",
+      "speak_text": "N, wie Nase",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "👃",
+      "options": [
+        { "id": "M", "label": "M m" },
+        { "id": "N", "label": "N n" },
+        { "id": "H", "label": "H h" }
+      ],
+      "correct_id": "N",
+      "hint": "N wie Nase!"
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe O?",
+      "speak_text": "O, wie Orange",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍊",
+      "options": [
+        { "id": "Q", "label": "Q q" },
+        { "id": "C", "label": "C c" },
+        { "id": "O", "label": "O o" }
+      ],
+      "correct_id": "O",
+      "hint": "O ist ganz rund wie eine Orange!"
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe P?",
+      "speak_text": "P, wie Pinguin",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐧",
+      "options": [
+        { "id": "P", "label": "P p" },
+        { "id": "B", "label": "B b" },
+        { "id": "R", "label": "R r" }
+      ],
+      "correct_id": "P",
+      "hint": "P wie Pinguin!"
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe Q?",
+      "speak_text": "Q, wie Qualle",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🪼",
+      "options": [
+        { "id": "O", "label": "O o" },
+        { "id": "Q", "label": "Q q" },
+        { "id": "G", "label": "G g" }
+      ],
+      "correct_id": "Q",
+      "hint": "Das große Q ist ein O mit einem kleinen Strich!"
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe R?",
+      "speak_text": "R, wie Regenbogen",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌈",
+      "options": [
+        { "id": "P", "label": "P p" },
+        { "id": "K", "label": "K k" },
+        { "id": "R", "label": "R r" }
+      ],
+      "correct_id": "R",
+      "hint": "R wie Regenbogen!"
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe S?",
+      "speak_text": "S, wie Sonne",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "☀️",
+      "options": [
+        { "id": "S", "label": "S s" },
+        { "id": "Z", "label": "Z z" },
+        { "id": "C", "label": "C c" }
+      ],
+      "correct_id": "S",
+      "hint": "S schlängelt sich wie eine kleine Schlange!"
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe T?",
+      "speak_text": "T, wie Tiger",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐯",
+      "options": [
+        { "id": "F", "label": "F f" },
+        { "id": "T", "label": "T t" },
+        { "id": "L", "label": "L l" }
+      ],
+      "correct_id": "T",
+      "hint": "T wie Tiger hat oben ein Dach!"
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe U?",
+      "speak_text": "U, wie Uhr",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⏰",
+      "options": [
+        { "id": "V", "label": "V v" },
+        { "id": "O", "label": "O o" },
+        { "id": "U", "label": "U u" }
+      ],
+      "correct_id": "U",
+      "hint": "U ist unten rund wie eine Schale!"
+    },
+    {
+      "id": "q22",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe V?",
+      "speak_text": "V, wie Vogel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐦",
+      "options": [
+        { "id": "V", "label": "V v" },
+        { "id": "U", "label": "U u" },
+        { "id": "W", "label": "W w" }
+      ],
+      "correct_id": "V",
+      "hint": "V ist unten spitz wie ein Schnabel!"
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe W?",
+      "speak_text": "W, wie Wal",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐳",
+      "options": [
+        { "id": "M", "label": "M m" },
+        { "id": "W", "label": "W w" },
+        { "id": "V", "label": "V v" }
+      ],
+      "correct_id": "W",
+      "hint": "W sieht aus wie ein umgedrehtes M!"
+    },
+    {
+      "id": "q24",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe X?",
+      "speak_text": "X, wie Xylofon",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "K", "label": "K k" },
+        { "id": "Y", "label": "Y y" },
+        { "id": "X", "label": "X x" }
+      ],
+      "correct_id": "X",
+      "hint": "X ist ein Kreuz aus zwei Strichen!"
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe Y?",
+      "speak_text": "Y, wie Yacht",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⛵",
+      "options": [
+        { "id": "Y", "label": "Y y" },
+        { "id": "V", "label": "V v" },
+        { "id": "X", "label": "X x" }
+      ],
+      "correct_id": "Y",
+      "hint": "Y sieht aus wie eine kleine Zwille!"
+    },
+    {
+      "id": "q26",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Buchstabe Z?",
+      "speak_text": "Z, wie Zebra",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦓",
+      "options": [
+        { "id": "S", "label": "S s" },
+        { "id": "Z", "label": "Z z" },
+        { "id": "N", "label": "N n" }
+      ],
+      "correct_id": "Z",
+      "hint": "Z wie Zebra macht ein Zick-Zack!"
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Umlaut Ä?",
+      "speak_text": "Ä, wie Äpfel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎🍎",
+      "options": [
+        { "id": "A", "label": "A a" },
+        { "id": "Ö", "label": "Ö ö" },
+        { "id": "Ä", "label": "Ä ä" },
+        { "id": "Ü", "label": "Ü ü" }
+      ],
+      "correct_id": "Ä",
+      "hint": "Ä ist ein A mit zwei Punkten oben drauf!"
+    },
+    {
+      "id": "q28",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Umlaut Ö?",
+      "speak_text": "Ö, wie Öl",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🫒",
+      "options": [
+        { "id": "Ö", "label": "Ö ö" },
+        { "id": "O", "label": "O o" },
+        { "id": "Ä", "label": "Ä ä" },
+        { "id": "Ü", "label": "Ü ü" }
+      ],
+      "correct_id": "Ö",
+      "hint": "Ö ist ein O mit zwei Punkten oben drauf!"
+    },
+    {
+      "id": "q29",
+      "type": "multiple_choice",
+      "prompt": "Wo ist der Umlaut Ü?",
+      "speak_text": "Ü, wie Überraschung",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🎁",
+      "options": [
+        { "id": "U", "label": "U u" },
+        { "id": "Ü", "label": "Ü ü" },
+        { "id": "Ä", "label": "Ä ä" },
+        { "id": "Ö", "label": "Ö ö" }
+      ],
+      "correct_id": "Ü",
+      "hint": "Ü ist ein U mit zwei Punkten oben drauf!"
+    },
+    {
+      "id": "q30",
+      "type": "multiple_choice",
+      "prompt": "Wo ist das Eszett (ß)?",
+      "speak_text": "Eszett, wie in Fuß",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦶",
+      "options": [
+        { "id": "B", "label": "B b" },
+        { "id": "S", "label": "S s" },
+        { "id": "ß", "label": "ß" },
+        { "id": "P", "label": "P p" }
+      ],
+      "correct_id": "ß",
+      "hint": "Das Eszett (ß) klingt wie ein scharfes S – wie in Fuß!"
+    }
+  ]
+}

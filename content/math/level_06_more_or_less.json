@@ -1,0 +1,173 @@
+{
+  "id": "math-06-more-or-less",
+  "category": "math",
+  "order": 6,
+  "title": "Größer, Kleiner, Gleich",
+  "subtitle": "Vergleiche die Zahlen mit <, > und =!",
+  "age_range": "5-7",
+  "icon": "⚖️",
+  "theme_color": "#0EA5E9",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 5 und 2?",
+      "speak_text": "Ist fünf größer, kleiner oder gleich zwei?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "5  ___  2",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "gt",
+      "hint": "Das Krokodil frisst immer die größere Zahl: 5 > 2!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 3 und 7?",
+      "speak_text": "Ist drei größer, kleiner oder gleich sieben?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "3  ___  7",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "lt",
+      "hint": "7 ist größer als 3, also 3 < 7!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 6 und 6?",
+      "speak_text": "Ist sechs größer, kleiner oder gleich sechs?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "6  ___  6",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "eq",
+      "hint": "Beide Zahlen sind genau gleich: 6 = 6!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 9 und 4?",
+      "speak_text": "Ist neun größer, kleiner oder gleich vier?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "9  ___  4",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "gt",
+      "hint": "9 ist größer als 4: 9 > 4!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 8 und 10?",
+      "speak_text": "Ist acht größer, kleiner oder gleich zehn?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "8  ___  10",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "lt",
+      "hint": "8 ist kleiner als 10: 8 < 10!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 12 und 12?",
+      "speak_text": "Ist zwölf größer, kleiner oder gleich zwölf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "12  ___  12",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "eq",
+      "hint": "Zwölf ist gleich zwölf: 12 = 12!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 15 und 11?",
+      "speak_text": "Ist fünfzehn größer, kleiner oder gleich elf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "15  ___  11",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "gt",
+      "hint": "15 ist größer als 11: 15 > 11!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 13 und 18?",
+      "speak_text": "Ist dreizehn größer, kleiner oder gleich achtzehn?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "13  ___  18",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "lt",
+      "hint": "13 ist kleiner als 18: 13 < 18!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 20 und 19?",
+      "speak_text": "Ist zwanzig größer, kleiner oder gleich neunzehn?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "20  ___  19",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "gt",
+      "hint": "20 ist eins größer als 19: 20 > 19!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Welches Zeichen passt zwischen 14 und 17?",
+      "speak_text": "Ist vierzehn größer, kleiner oder gleich siebzehn?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "14  ___  17",
+      "options": [
+        { "id": "gt", "label": ">" },
+        { "id": "lt", "label": "<" },
+        { "id": "eq", "label": "=" }
+      ],
+      "correct_id": "lt",
+      "hint": "14 ist kleiner als 17: 14 < 17!"
+    }
+  ]
+}

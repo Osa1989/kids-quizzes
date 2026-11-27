@@ -1,0 +1,461 @@
+{
+  "id": "arabic-02-harakat-sounds",
+  "category": "arabic",
+  "order": 2,
+  "title": "الْحَرَكَاتُ عَلَى كُلِّ الْحُرُوف",
+  "subtitle": "فَتْحَة وَكَسْرَة وَضَمَّة لِجَمِيعِ الْحُرُوفِ الْـ٢٨!",
+  "age_range": "4-6",
+  "icon": "🎵",
+  "theme_color": "#0EA5E9",
+  "rtl": true,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "أَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "أَ" },
+        { "id": "k", "label": "إِ" },
+        { "id": "d", "label": "أُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الْأَلِف: أَ"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "بِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "بَ" },
+        { "id": "k", "label": "بِ" },
+        { "id": "d", "label": "بُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الْبَاء: بِ"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "تُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "تَ" },
+        { "id": "k", "label": "تِ" },
+        { "id": "d", "label": "تُ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ التَّاء: تُ"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "ثَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "ثَ" },
+        { "id": "k", "label": "ثِ" },
+        { "id": "d", "label": "ثُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الثَّاء: ثَ"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "جِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "جَ" },
+        { "id": "k", "label": "جِ" },
+        { "id": "d", "label": "جُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الْجِيم: جِ"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "حُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "حَ" },
+        { "id": "k", "label": "حِ" },
+        { "id": "d", "label": "حُ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الْحَاء: حُ"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "خَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "خِ" },
+        { "id": "f", "label": "خَ" },
+        { "id": "d", "label": "خُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الْخَاء: خَ"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "دِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "d", "label": "دُ" },
+        { "id": "f", "label": "دَ" },
+        { "id": "k", "label": "دِ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الدَّال: دِ"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "ذُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "d", "label": "ذُ" },
+        { "id": "f", "label": "ذَ" },
+        { "id": "k", "label": "ذِ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الذَّال: ذُ"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "رَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "رَ" },
+        { "id": "k", "label": "رِ" },
+        { "id": "d", "label": "رُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الرَّاء: رَ"
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "زِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "زَ" },
+        { "id": "k", "label": "زِ" },
+        { "id": "d", "label": "زُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الزَّاي: زِ"
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "سُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "سَ" },
+        { "id": "d", "label": "سُ" },
+        { "id": "k", "label": "سِ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ السِّين: سُ"
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "شَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "شِ" },
+        { "id": "d", "label": "شُ" },
+        { "id": "f", "label": "شَ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الشِّين: شَ"
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "صِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "صِ" },
+        { "id": "f", "label": "صَ" },
+        { "id": "d", "label": "صُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الصَّاد: صِ"
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "ضُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "ضَ" },
+        { "id": "k", "label": "ضِ" },
+        { "id": "d", "label": "ضُ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الضَّاد: ضُ"
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "طَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "طَ" },
+        { "id": "k", "label": "طِ" },
+        { "id": "d", "label": "طُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الطَّاء: طَ"
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "ظِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "ظَ" },
+        { "id": "k", "label": "ظِ" },
+        { "id": "d", "label": "ظُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الظَّاء: ظِ"
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "عُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "d", "label": "عُ" },
+        { "id": "f", "label": "عَ" },
+        { "id": "k", "label": "عِ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الْعَيْن: عُ"
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "غَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "غِ" },
+        { "id": "f", "label": "غَ" },
+        { "id": "d", "label": "غُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الْغَيْن: غَ"
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "فِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "فَ" },
+        { "id": "d", "label": "فُ" },
+        { "id": "k", "label": "فِ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الْفَاء: فِ"
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "قُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "قَ" },
+        { "id": "k", "label": "قِ" },
+        { "id": "d", "label": "قُ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الْقَاف: قُ"
+    },
+    {
+      "id": "q22",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "كَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "كَ" },
+        { "id": "k", "label": "كِ" },
+        { "id": "d", "label": "كُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الْكَاف: كَ"
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "لِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "لِ" },
+        { "id": "f", "label": "لَ" },
+        { "id": "d", "label": "لُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ اللَّام: لِ"
+    },
+    {
+      "id": "q24",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "مُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "مَ" },
+        { "id": "k", "label": "مِ" },
+        { "id": "d", "label": "مُ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الْمِيم: مُ"
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "نَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "نِ" },
+        { "id": "f", "label": "نَ" },
+        { "id": "d", "label": "نُ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ النُّون: نَ"
+    },
+    {
+      "id": "q26",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "هِ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "f", "label": "هَ" },
+        { "id": "k", "label": "هِ" },
+        { "id": "d", "label": "هُ" }
+      ],
+      "correct_id": "k",
+      "hint": "الْكَسْرَةُ تَحْتَ الْهَاء: هِ"
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "وُ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "d", "label": "وُ" },
+        { "id": "f", "label": "وَ" },
+        { "id": "k", "label": "وِ" }
+      ],
+      "correct_id": "d",
+      "hint": "الضَّمَّةُ فَوْقَ الْوَاو: وُ"
+    },
+    {
+      "id": "q28",
+      "type": "multiple_choice",
+      "prompt": "اِسْتَمِعْ وَاخْتَرِ الصَّوْتَ الصَّحِيح:",
+      "speak_text": "يَ",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "k", "label": "يِ" },
+        { "id": "d", "label": "يُ" },
+        { "id": "f", "label": "يَ" }
+      ],
+      "correct_id": "f",
+      "hint": "الْفَتْحَةُ فَوْقَ الْيَاء: يَ"
+    }
+  ]
+}

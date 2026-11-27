@@ -1,0 +1,193 @@
+{
+  "id": "german-05-bilingual-memory",
+  "category": "german",
+  "order": 5,
+  "title": "Deutsch – العربية Memory",
+  "subtitle": "Finde die passenden Wortpaare!",
+  "age_range": "5-8",
+  "icon": "🃏",
+  "theme_color": "#7C3AED",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "memory_match",
+      "prompt": "Runde 1: Finde die 4 Tier-Paare!",
+      "speak_text": "Finde die Tierpaare!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "round_label": "Tiere – الْحَيَوَانَات",
+      "pairs": [
+        {
+          "id": "cat",
+          "left_label": "die Katze",
+          "left_lang": "de-DE",
+          "left_color": "#DC2626",
+          "right_label": "قِطَّة",
+          "right_lang": "ar-SA",
+          "visual": "🐱"
+        },
+        {
+          "id": "dog",
+          "left_label": "der Hund",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "كَلْب",
+          "right_lang": "ar-SA",
+          "visual": "🐶"
+        },
+        {
+          "id": "lion",
+          "left_label": "der Löwe",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "أَسَد",
+          "right_lang": "ar-SA",
+          "visual": "🦁"
+        },
+        {
+          "id": "fish",
+          "left_label": "der Fisch",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "سَمَكَة",
+          "right_lang": "ar-SA",
+          "visual": "🐟"
+        }
+      ],
+      "hint": "Hör genau zu, wenn du eine Karte umdrehst!"
+    },
+    {
+      "id": "q2",
+      "type": "memory_match",
+      "prompt": "Runde 2: Finde die 6 Essens-Paare!",
+      "speak_text": "Finde die Essenspaare!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "round_label": "Essen – الطَّعَام",
+      "pairs": [
+        {
+          "id": "apple",
+          "left_label": "der Apfel",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "تُفَّاحَة",
+          "right_lang": "ar-SA",
+          "visual": "🍎"
+        },
+        {
+          "id": "banana",
+          "left_label": "die Banane",
+          "left_lang": "de-DE",
+          "left_color": "#DC2626",
+          "right_label": "مَوْز",
+          "right_lang": "ar-SA",
+          "visual": "🍌"
+        },
+        {
+          "id": "bread",
+          "left_label": "das Brot",
+          "left_lang": "de-DE",
+          "left_color": "#16A34A",
+          "right_label": "خُبْز",
+          "right_lang": "ar-SA",
+          "visual": "🍞"
+        },
+        {
+          "id": "water",
+          "left_label": "das Wasser",
+          "left_lang": "de-DE",
+          "left_color": "#16A34A",
+          "right_label": "مَاء",
+          "right_lang": "ar-SA",
+          "visual": "💧"
+        },
+        {
+          "id": "cheese",
+          "left_label": "der Käse",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "جُبْن",
+          "right_lang": "ar-SA",
+          "visual": "🧀"
+        },
+        {
+          "id": "milk",
+          "left_label": "die Milch",
+          "left_lang": "de-DE",
+          "left_color": "#DC2626",
+          "right_label": "حَلِيب",
+          "right_lang": "ar-SA",
+          "visual": "🥛"
+        }
+      ],
+      "hint": "Achte auf das kleine Bild auf jeder Karte!"
+    },
+    {
+      "id": "q3",
+      "type": "memory_match",
+      "prompt": "Runde 3: Finde die 6 Natur- und Zuhause-Paare!",
+      "speak_text": "Finde die Natur- und Zuhause-Paare!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "round_label": "Natur & Zuhause – الطَّبِيعَةُ وَالْبَيْت",
+      "pairs": [
+        {
+          "id": "sun",
+          "left_label": "die Sonne",
+          "left_lang": "de-DE",
+          "left_color": "#DC2626",
+          "right_label": "شَمْس",
+          "right_lang": "ar-SA",
+          "visual": "☀️"
+        },
+        {
+          "id": "moon",
+          "left_label": "der Mond",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "قَمَر",
+          "right_lang": "ar-SA",
+          "visual": "🌙"
+        },
+        {
+          "id": "house",
+          "left_label": "das Haus",
+          "left_lang": "de-DE",
+          "left_color": "#16A34A",
+          "right_label": "بَيْت",
+          "right_lang": "ar-SA",
+          "visual": "🏠"
+        },
+        {
+          "id": "tree",
+          "left_label": "der Baum",
+          "left_lang": "de-DE",
+          "left_color": "#2563EB",
+          "right_label": "شَجَرَة",
+          "right_lang": "ar-SA",
+          "visual": "🌳"
+        },
+        {
+          "id": "flower",
+          "left_label": "die Blume",
+          "left_lang": "de-DE",
+          "left_color": "#DC2626",
+          "right_label": "زَهْرَة",
+          "right_lang": "ar-SA",
+          "visual": "🌸"
+        },
+        {
+          "id": "book",
+          "left_label": "das Buch",
+          "left_lang": "de-DE",
+          "left_color": "#16A34A",
+          "right_label": "كِتَاب",
+          "right_lang": "ar-SA",
+          "visual": "📖"
+        }
+      ],
+      "hint": "Du kennst schon fast alle Wörter auf Deutsch und Arabisch!"
+    }
+  ]
+}

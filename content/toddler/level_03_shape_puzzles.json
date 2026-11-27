@@ -1,0 +1,132 @@
+{
+  "id": "toddler-03-shape-puzzles",
+  "category": "toddler",
+  "order": 3,
+  "title": "Formen-Puzzle",
+  "subtitle": "Lege jede bunte Form in ihr Feld!",
+  "age_range": "1-3",
+  "icon": "🧩",
+  "theme_color": "#8B5CF6",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shape_puzzle",
+      "prompt": "Setze Kreis und Quadrat ein!",
+      "speak_text": "Setze Kreis und Quadrat ein!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Erste Formen",
+      "pieces": [
+        { "id": "circle", "label": "Kreis", "shape": "circle", "color": "#EF4444" },
+        { "id": "square", "label": "Quadrat", "shape": "square", "color": "#3B82F6" }
+      ],
+      "hint": "Ziehe jede Form in den passenden Umriss!"
+    },
+    {
+      "id": "q2",
+      "type": "shape_puzzle",
+      "prompt": "Setze Dreieck und Stern ein!",
+      "speak_text": "Setze Dreieck und Stern ein!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Funkelnde Formen",
+      "pieces": [
+        { "id": "triangle", "label": "Dreieck", "shape": "triangle", "color": "#10B981" },
+        { "id": "star", "label": "Stern", "shape": "star", "color": "#F59E0B" }
+      ],
+      "hint": "Der gelbe Stern passt ins Sternen-Feld!"
+    },
+    {
+      "id": "q3",
+      "type": "shape_puzzle",
+      "prompt": "Setze Herz und Mond ein!",
+      "speak_text": "Setze Herz und Mond ein!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Nacht & Liebe",
+      "pieces": [
+        { "id": "heart", "label": "Herz", "shape": "heart", "color": "#EC4899" },
+        { "id": "moon", "label": "Mond", "shape": "moon", "color": "#6366F1" }
+      ],
+      "hint": "Das rosa Herz und der blaue Mond!"
+    },
+    {
+      "id": "q4",
+      "type": "shape_puzzle",
+      "prompt": "Finde die 3 passenden Formen!",
+      "speak_text": "Finde die drei passenden Formen!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Bunte Drei",
+      "pieces": [
+        { "id": "circle", "label": "Kreis", "shape": "circle", "color": "#F97316" },
+        { "id": "triangle", "label": "Dreieck", "shape": "triangle", "color": "#22C55E" },
+        { "id": "square", "label": "Quadrat", "shape": "square", "color": "#0EA5E9" }
+      ],
+      "hint": "Achte auf die Form und die Farbe!"
+    },
+    {
+      "id": "q5",
+      "type": "shape_puzzle",
+      "prompt": "Ordne Stern, Herz und Raute zu!",
+      "speak_text": "Ordne Stern, Herz und Raute zu!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Schatzkiste",
+      "pieces": [
+        { "id": "star", "label": "Stern", "shape": "star", "color": "#EAB308" },
+        { "id": "heart", "label": "Herz", "shape": "heart", "color": "#EF4444" },
+        { "id": "diamond", "label": "Raute", "shape": "diamond", "color": "#06B6D4" }
+      ],
+      "hint": "Jeder Edelstein hat seinen eigenen Platz!"
+    },
+    {
+      "id": "q6",
+      "type": "shape_puzzle",
+      "prompt": "Lege alle 3 Formen richtig hin!",
+      "speak_text": "Lege alle drei Formen richtig hin!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Bauklötze",
+      "pieces": [
+        { "id": "hexagon", "label": "Sechseck", "shape": "hexagon", "color": "#8B5CF6" },
+        { "id": "moon", "label": "Mond", "shape": "moon", "color": "#F59E0B" },
+        { "id": "circle", "label": "Kreis", "shape": "circle", "color": "#14B8A6" }
+      ],
+      "hint": "Das Sechseck hat sechs kleine Ecken!"
+    },
+    {
+      "id": "q7",
+      "type": "shape_puzzle",
+      "prompt": "Super-Puzzle mit 4 Formen!",
+      "speak_text": "Super-Puzzle mit vier Formen!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Regenbogen-Formen",
+      "pieces": [
+        { "id": "circle", "label": "Kreis", "shape": "circle", "color": "#EF4444" },
+        { "id": "square", "label": "Quadrat", "shape": "square", "color": "#3B82F6" },
+        { "id": "triangle", "label": "Dreieck", "shape": "triangle", "color": "#16A34A" },
+        { "id": "star", "label": "Stern", "shape": "star", "color": "#F59E0B" }
+      ],
+      "hint": "Du schaffst alle vier!"
+    },
+    {
+      "id": "q8",
+      "type": "shape_puzzle",
+      "prompt": "Meister-Puzzle mit 4 Formen!",
+      "speak_text": "Meister-Puzzle mit vier Formen!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Formen-Meister",
+      "pieces": [
+        { "id": "heart", "label": "Herz", "shape": "heart", "color": "#EC4899" },
+        { "id": "diamond", "label": "Raute", "shape": "diamond", "color": "#0EA5E9" },
+        { "id": "moon", "label": "Mond", "shape": "moon", "color": "#6366F1" },
+        { "id": "hexagon", "label": "Sechseck", "shape": "hexagon", "color": "#10B981" }
+      ],
+      "hint": "Tippe eine Form an und dann ihren Schatten!"
+    }
+  ]
+}

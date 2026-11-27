@@ -1,0 +1,179 @@
+{
+  "id": "arabic-06-colors-shapes",
+  "category": "arabic",
+  "order": 6,
+  "title": "الْأَلْوَانُ وَالْأَشْكَال",
+  "subtitle": "تَعَلَّمْ أَسْمَاءَ الْأَلْوَانِ وَالْأَشْكَال!",
+  "age_range": "3-6",
+  "icon": "🎨",
+  "theme_color": "#F43F5E",
+  "rtl": true,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "أَحْمَر",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🔴",
+      "options": [
+        { "id": "red", "label": "أَحْمَر" },
+        { "id": "blue", "label": "أَزْرَق" },
+        { "id": "green", "label": "أَخْضَر" }
+      ],
+      "correct_id": "red",
+      "hint": "لَوْنُ التُّفَّاحَةِ وَالْفَرَاوِلَة: أَحْمَر"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "أَزْرَق",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🔵",
+      "options": [
+        { "id": "yellow", "label": "أَصْفَر" },
+        { "id": "blue", "label": "أَزْرَق" },
+        { "id": "red", "label": "أَحْمَر" }
+      ],
+      "correct_id": "blue",
+      "hint": "لَوْنُ السَّمَاءِ وَالْبَحْر: أَزْرَق"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "أَخْضَر",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🟢",
+      "options": [
+        { "id": "orange", "label": "بُرْتُقَالِي" },
+        { "id": "black", "label": "أَسْوَد" },
+        { "id": "green", "label": "أَخْضَر" }
+      ],
+      "correct_id": "green",
+      "hint": "لَوْنُ الْأَشْجَارِ وَالْعُشْب: أَخْضَر"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "أَصْفَر",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🟡",
+      "options": [
+        { "id": "yellow", "label": "أَصْفَر" },
+        { "id": "white", "label": "أَبْيَض" },
+        { "id": "blue", "label": "أَزْرَق" }
+      ],
+      "correct_id": "yellow",
+      "hint": "لَوْنُ الشَّمْسِ وَالْمَوْز: أَصْفَر"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "بُرْتُقَالِي",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🟠",
+      "options": [
+        { "id": "red", "label": "أَحْمَر" },
+        { "id": "orange", "label": "بُرْتُقَالِي" },
+        { "id": "green", "label": "أَخْضَر" },
+        { "id": "blue", "label": "أَزْرَق" }
+      ],
+      "correct_id": "orange",
+      "hint": "مِثْلُ لَوْنِ الْبُرْتُقَالَة: بُرْتُقَالِي"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "أَبْيَض",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "⚪",
+      "options": [
+        { "id": "black", "label": "أَسْوَد" },
+        { "id": "white", "label": "أَبْيَض" },
+        { "id": "yellow", "label": "أَصْفَر" },
+        { "id": "red", "label": "أَحْمَر" }
+      ],
+      "correct_id": "white",
+      "hint": "لَوْنُ الثَّلْجِ وَالْحَلِيب: أَبْيَض"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا اللَّوْن؟",
+      "speak_text": "أَسْوَد",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "⚫",
+      "options": [
+        { "id": "white", "label": "أَبْيَض" },
+        { "id": "blue", "label": "أَزْرَق" },
+        { "id": "black", "label": "أَسْوَد" },
+        { "id": "green", "label": "أَخْضَر" }
+      ],
+      "correct_id": "black",
+      "hint": "لَوْنُ اللَّيْلِ الْمُظْلِم: أَسْوَد"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "مَا اسْمُ هَذَا الشَّكْل؟",
+      "speak_text": "دَائِرَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "⭕",
+      "options": [
+        { "id": "circle", "label": "دَائِرَة" },
+        { "id": "square", "label": "مُرَبَّع" },
+        { "id": "triangle", "label": "مُثَلَّث" },
+        { "id": "star", "label": "نَجْمَة" }
+      ],
+      "correct_id": "circle",
+      "hint": "مُسْتَدِيرَةٌ مِثْلُ الْكُرَة: دَائِرَة"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "مَا اسْمُ هَذَا الشَّكْل؟",
+      "speak_text": "مُرَبَّع",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🟦",
+      "options": [
+        { "id": "circle", "label": "دَائِرَة" },
+        { "id": "square", "label": "مُرَبَّع" },
+        { "id": "triangle", "label": "مُثَلَّث" },
+        { "id": "heart", "label": "قَلْب" }
+      ],
+      "correct_id": "square",
+      "hint": "لَهُ أَرْبَعُ زَوَايَا مُتَسَاوِيَة: مُرَبَّع"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "مَا اسْمُ هَذَا الشَّكْل؟",
+      "speak_text": "مُثَلَّث",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🔺",
+      "options": [
+        { "id": "square", "label": "مُرَبَّع" },
+        { "id": "circle", "label": "دَائِرَة" },
+        { "id": "triangle", "label": "مُثَلَّث" },
+        { "id": "star", "label": "نَجْمَة" }
+      ],
+      "correct_id": "triangle",
+      "hint": "لَهُ ثَلَاثُ زَوَايَا: مُثَلَّث"
+    }
+  ]
+}

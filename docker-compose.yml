@@ -1,0 +1,14 @@
+services:
+  kidslearn:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      network: host
+    container_name: kidslearn
+    ports:
+      - "${PORT:-8080}:8080"
+    volumes:
+      - ./content:/app/content:ro
+      - ./audio:/app/audio:ro
+      - ./data:/app/data
+    restart: unless-stopped

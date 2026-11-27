@@ -1,0 +1,183 @@
+{
+  "id": "math-03-add-sub-20",
+  "category": "math",
+  "order": 3,
+  "title": "Rechnen bis 20",
+  "subtitle": "Plus und Minus über die 10!",
+  "age_range": "6-7",
+  "icon": "🚀",
+  "theme_color": "#0284C7",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 7 + 5?",
+      "speak_text": "Wie viel ist sieben plus fünf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "7 + 5 = ?",
+      "options": [
+        { "id": "11", "label": "11" },
+        { "id": "12", "label": "12" },
+        { "id": "13", "label": "13" },
+        { "id": "14", "label": "14" }
+      ],
+      "correct_id": "12",
+      "hint": "Erst bis 10: 7 + 3 = 10, dann noch + 2 = 12!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 8 + 5?",
+      "speak_text": "Wie viel ist acht plus fünf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "8 + 5 = ?",
+      "options": [
+        { "id": "12", "label": "12" },
+        { "id": "13", "label": "13" },
+        { "id": "14", "label": "14" },
+        { "id": "15", "label": "15" }
+      ],
+      "correct_id": "13",
+      "hint": "8 + 2 = 10, und 10 + 3 = 13!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 9 + 4?",
+      "speak_text": "Wie viel ist neun plus vier?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "9 + 4 = ?",
+      "options": [
+        { "id": "11", "label": "11" },
+        { "id": "12", "label": "12" },
+        { "id": "13", "label": "13" },
+        { "id": "14", "label": "14" }
+      ],
+      "correct_id": "13",
+      "hint": "9 + 1 = 10, dann noch + 3 = 13!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 6 + 8?",
+      "speak_text": "Wie viel ist sechs plus acht?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "6 + 8 = ?",
+      "options": [
+        { "id": "13", "label": "13" },
+        { "id": "14", "label": "14" },
+        { "id": "15", "label": "15" },
+        { "id": "16", "label": "16" }
+      ],
+      "correct_id": "14",
+      "hint": "8 + 2 = 10, und 10 + 4 = 14!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 9 + 7?",
+      "speak_text": "Wie viel ist neun plus sieben?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "9 + 7 = ?",
+      "options": [
+        { "id": "15", "label": "15" },
+        { "id": "16", "label": "16" },
+        { "id": "17", "label": "17" },
+        { "id": "18", "label": "18" }
+      ],
+      "correct_id": "16",
+      "hint": "9 + 1 = 10, dann noch + 6 = 16!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 12 - 5?",
+      "speak_text": "Wie viel ist zwölf minus fünf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "12 - 5 = ?",
+      "options": [
+        { "id": "6", "label": "6" },
+        { "id": "7", "label": "7" },
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" }
+      ],
+      "correct_id": "7",
+      "hint": "Erst bis 10: 12 - 2 = 10, dann 10 - 3 = 7!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 14 - 6?",
+      "speak_text": "Wie viel ist vierzehn minus sechs?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "14 - 6 = ?",
+      "options": [
+        { "id": "7", "label": "7" },
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" },
+        { "id": "10", "label": "10" }
+      ],
+      "correct_id": "8",
+      "hint": "14 - 4 = 10, dann 10 - 2 = 8!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 15 - 8?",
+      "speak_text": "Wie viel ist fünfzehn minus acht?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "15 - 8 = ?",
+      "options": [
+        { "id": "6", "label": "6" },
+        { "id": "7", "label": "7" },
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" }
+      ],
+      "correct_id": "7",
+      "hint": "15 - 5 = 10, dann 10 - 3 = 7!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 17 - 9?",
+      "speak_text": "Wie viel ist siebzehn minus neun?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "17 - 9 = ?",
+      "options": [
+        { "id": "7", "label": "7" },
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" },
+        { "id": "10", "label": "10" }
+      ],
+      "correct_id": "8",
+      "hint": "17 - 7 = 10, dann 10 - 2 = 8!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Wie viel ist 13 + 6?",
+      "speak_text": "Wie viel ist dreizehn plus sechs?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "13 + 6 = ?",
+      "options": [
+        { "id": "17", "label": "17" },
+        { "id": "18", "label": "18" },
+        { "id": "19", "label": "19" },
+        { "id": "20", "label": "20" }
+      ],
+      "correct_id": "19",
+      "hint": "3 + 6 = 9, also ist 13 + 6 = 19!"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "math-07-even-odd",
+  "category": "math",
+  "order": 7,
+  "title": "Gerade oder Ungerade?",
+  "subtitle": "Sortiere die Zahlen in das richtige Feld!",
+  "age_range": "5-7",
+  "icon": "🎲",
+  "theme_color": "#EC4899",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist zwei gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎🍎",
+      "display_word": "2",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "even",
+      "hint": "2 lässt sich fair in 1 + 1 teilen: gerade!"
+    },
+    {
+      "id": "q2",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist drei gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⭐ ⭐ ⭐",
+      "display_word": "3",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "odd",
+      "hint": "Bei 3 bleibt 1 übrig: ungerade!"
+    },
+    {
+      "id": "q3",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist vier gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🎈🎈 🎈🎈",
+      "display_word": "4",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "even",
+      "hint": "4 = 2 + 2, genau zwei Paare: gerade!"
+    },
+    {
+      "id": "q4",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist fünf gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🖐️",
+      "display_word": "5",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "odd",
+      "hint": "5 ist ungerade!"
+    },
+    {
+      "id": "q5",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist sechs gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍓🍓🍓 🍓🍓🍓",
+      "display_word": "6",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "even",
+      "hint": "6 = 3 + 3: gerade!"
+    },
+    {
+      "id": "q6",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist sieben gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🎲",
+      "display_word": "7",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "odd",
+      "hint": "7 lässt sich nicht fair durch 2 teilen: ungerade!"
+    },
+    {
+      "id": "q7",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist acht gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐙",
+      "display_word": "8",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "even",
+      "hint": "8 = 4 + 4: gerade!"
+    },
+    {
+      "id": "q8",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist neun gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🔢",
+      "display_word": "9",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "odd",
+      "hint": "9 ist ungerade!"
+    },
+    {
+      "id": "q9",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist zehn gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🙌",
+      "display_word": "10",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "even",
+      "hint": "10 = 5 + 5: gerade!"
+    },
+    {
+      "id": "q10",
+      "type": "category_sort",
+      "prompt": "Ist diese Zahl gerade oder ungerade?",
+      "speak_text": "Ist zwölf gerade oder ungerade?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🕒",
+      "display_word": "12",
+      "buckets": [
+        { "id": "even", "label": "Gerade", "color": "#2563EB" },
+        { "id": "odd", "label": "Ungerade", "color": "#EA580C" }
+      ],
+      "correct_bucket": "even",
+      "hint": "12 = 6 + 6: gerade!"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": "german-01-vocab-basics",
+  "category": "german",
+  "order": 1,
+  "title": "Erste Wörter (A–Z, Ä, Ö, Ü, ß)",
+  "subtitle": "Ein Wort für jeden Buchstaben im deutschen Alphabet!",
+  "age_range": "3-6",
+  "icon": "🗣️",
+  "theme_color": "#2563EB",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "A wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Apfel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎",
+      "options": [
+        { "id": "apfel", "label": "der Apfel" },
+        { "id": "ball", "label": "der Ball" },
+        { "id": "hund", "label": "der Hund" }
+      ],
+      "correct_id": "apfel",
+      "hint": "A wie Apfel!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "B wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Ball",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⚽",
+      "options": [
+        { "id": "apfel", "label": "der Apfel" },
+        { "id": "ball", "label": "der Ball" },
+        { "id": "mond", "label": "der Mond" }
+      ],
+      "correct_id": "ball",
+      "hint": "B wie Ball!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "C wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Clown",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🤡",
+      "options": [
+        { "id": "fisch", "label": "der Fisch" },
+        { "id": "sonne", "label": "die Sonne" },
+        { "id": "clown", "label": "der Clown" }
+      ],
+      "correct_id": "clown",
+      "hint": "C wie Clown!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "D wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Dinosaurier",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦕",
+      "options": [
+        { "id": "dino", "label": "der Dinosaurier" },
+        { "id": "elefant", "label": "der Elefant" },
+        { "id": "tiger", "label": "der Tiger" }
+      ],
+      "correct_id": "dino",
+      "hint": "D wie Dinosaurier!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "E wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Elefant",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐘",
+      "options": [
+        { "id": "giraffe", "label": "die Giraffe" },
+        { "id": "elefant", "label": "der Elefant" },
+        { "id": "loewe", "label": "der Löwe" }
+      ],
+      "correct_id": "elefant",
+      "hint": "E wie Elefant!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "F wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Fisch",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐟",
+      "options": [
+        { "id": "vogel", "label": "der Vogel" },
+        { "id": "wal", "label": "der Wal" },
+        { "id": "fisch", "label": "der Fisch" }
+      ],
+      "correct_id": "fisch",
+      "hint": "F wie Fisch!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "G wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Giraffe",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦒",
+      "options": [
+        { "id": "giraffe", "label": "die Giraffe" },
+        { "id": "katze", "label": "die Katze" },
+        { "id": "zebra", "label": "das Zebra" }
+      ],
+      "correct_id": "giraffe",
+      "hint": "G wie Giraffe!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "H wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Hund",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐶",
+      "options": [
+        { "id": "katze", "label": "die Katze" },
+        { "id": "hund", "label": "der Hund" },
+        { "id": "igel", "label": "der Igel" }
+      ],
+      "correct_id": "hund",
+      "hint": "H wie Hund!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "I wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Igel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦔",
+      "options": [
+        { "id": "hund", "label": "der Hund" },
+        { "id": "pinguin", "label": "der Pinguin" },
+        { "id": "igel", "label": "der Igel" }
+      ],
+      "correct_id": "igel",
+      "hint": "I wie Igel!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "J wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Jacke",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🧥",
+      "options": [
+        { "id": "jacke", "label": "die Jacke" },
+        { "id": "uhr", "label": "die Uhr" },
+        { "id": "nase", "label": "die Nase" }
+      ],
+      "correct_id": "jacke",
+      "hint": "J wie Jacke!"
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "prompt": "K wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Katze",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐱",
+      "options": [
+        { "id": "hund", "label": "der Hund" },
+        { "id": "katze", "label": "die Katze" },
+        { "id": "tiger", "label": "der Tiger" }
+      ],
+      "correct_id": "katze",
+      "hint": "K wie Katze!"
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "prompt": "L wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Löwe",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦁",
+      "options": [
+        { "id": "tiger", "label": "der Tiger" },
+        { "id": "zebra", "label": "das Zebra" },
+        { "id": "loewe", "label": "der Löwe" }
+      ],
+      "correct_id": "loewe",
+      "hint": "L wie Löwe!"
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "prompt": "M wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Mond",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌙",
+      "options": [
+        { "id": "mond", "label": "der Mond" },
+        { "id": "sonne", "label": "die Sonne" },
+        { "id": "regenbogen", "label": "der Regenbogen" }
+      ],
+      "correct_id": "mond",
+      "hint": "M wie Mond!"
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "prompt": "N wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Nase",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "👃",
+      "options": [
+        { "id": "fuss", "label": "der Fuß" },
+        { "id": "nase", "label": "die Nase" },
+        { "id": "uhr", "label": "die Uhr" }
+      ],
+      "correct_id": "nase",
+      "hint": "N wie Nase!"
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "prompt": "O wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Orange",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍊",
+      "options": [
+        { "id": "apfel", "label": "der Apfel" },
+        { "id": "oel", "label": "das Öl" },
+        { "id": "orange", "label": "die Orange" }
+      ],
+      "correct_id": "orange",
+      "hint": "O wie Orange!"
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "prompt": "P wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Pinguin",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐧",
+      "options": [
+        { "id": "pinguin", "label": "der Pinguin" },
+        { "id": "vogel", "label": "der Vogel" },
+        { "id": "wal", "label": "der Wal" }
+      ],
+      "correct_id": "pinguin",
+      "hint": "P wie Pinguin!"
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "prompt": "Q wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Qualle",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🪼",
+      "options": [
+        { "id": "fisch", "label": "der Fisch" },
+        { "id": "qualle", "label": "die Qualle" },
+        { "id": "wal", "label": "der Wal" }
+      ],
+      "correct_id": "qualle",
+      "hint": "Q wie Qualle!"
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "prompt": "R wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Regenbogen",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌈",
+      "options": [
+        { "id": "sonne", "label": "die Sonne" },
+        { "id": "mond", "label": "der Mond" },
+        { "id": "regenbogen", "label": "der Regenbogen" }
+      ],
+      "correct_id": "regenbogen",
+      "hint": "R wie Regenbogen!"
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "prompt": "S wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Sonne",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "☀️",
+      "options": [
+        { "id": "sonne", "label": "die Sonne" },
+        { "id": "mond", "label": "der Mond" },
+        { "id": "orange", "label": "die Orange" }
+      ],
+      "correct_id": "sonne",
+      "hint": "S wie Sonne!"
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "prompt": "T wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Tiger",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐯",
+      "options": [
+        { "id": "loewe", "label": "der Löwe" },
+        { "id": "tiger", "label": "der Tiger" },
+        { "id": "zebra", "label": "das Zebra" }
+      ],
+      "correct_id": "tiger",
+      "hint": "T wie Tiger!"
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "prompt": "U wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Uhr",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⏰",
+      "options": [
+        { "id": "jacke", "label": "die Jacke" },
+        { "id": "ball", "label": "der Ball" },
+        { "id": "uhr", "label": "die Uhr" }
+      ],
+      "correct_id": "uhr",
+      "hint": "U wie Uhr!"
+    },
+    {
+      "id": "q22",
+      "type": "multiple_choice",
+      "prompt": "V wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Vogel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐦",
+      "options": [
+        { "id": "vogel", "label": "der Vogel" },
+        { "id": "pinguin", "label": "der Pinguin" },
+        { "id": "fisch", "label": "der Fisch" }
+      ],
+      "correct_id": "vogel",
+      "hint": "V wie Vogel!"
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "prompt": "W wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Wal",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐳",
+      "options": [
+        { "id": "qualle", "label": "die Qualle" },
+        { "id": "wal", "label": "der Wal" },
+        { "id": "fisch", "label": "der Fisch" }
+      ],
+      "correct_id": "wal",
+      "hint": "W wie Wal!"
+    },
+    {
+      "id": "q24",
+      "type": "multiple_choice",
+      "prompt": "X wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "das Xylofon",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🎵",
+      "options": [
+        { "id": "yacht", "label": "die Yacht" },
+        { "id": "uhr", "label": "die Uhr" },
+        { "id": "xylofon", "label": "das Xylofon" }
+      ],
+      "correct_id": "xylofon",
+      "hint": "X wie Xylofon – damit macht man Musik!"
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "prompt": "Y wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Yacht",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⛵",
+      "options": [
+        { "id": "yacht", "label": "die Yacht" },
+        { "id": "ball", "label": "der Ball" },
+        { "id": "jacke", "label": "die Jacke" }
+      ],
+      "correct_id": "yacht",
+      "hint": "Y wie Yacht – ein schickes Boot!"
+    },
+    {
+      "id": "q26",
+      "type": "multiple_choice",
+      "prompt": "Z wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "das Zebra",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦓",
+      "options": [
+        { "id": "giraffe", "label": "die Giraffe" },
+        { "id": "zebra", "label": "das Zebra" },
+        { "id": "tiger", "label": "der Tiger" }
+      ],
+      "correct_id": "zebra",
+      "hint": "Z wie Zebra mit schwarzen und weißen Streifen!"
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "prompt": "Ä wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Äpfel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎🍎",
+      "options": [
+        { "id": "aepfel", "label": "die Äpfel" },
+        { "id": "orange", "label": "die Orange" },
+        { "id": "oel", "label": "das Öl" }
+      ],
+      "correct_id": "aepfel",
+      "hint": "Ä wie Äpfel (mit zwei Punkten auf dem A)!"
+    },
+    {
+      "id": "q28",
+      "type": "multiple_choice",
+      "prompt": "Ö wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "das Öl",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🫒",
+      "options": [
+        { "id": "aepfel", "label": "die Äpfel" },
+        { "id": "oel", "label": "das Öl" },
+        { "id": "fuss", "label": "der Fuß" }
+      ],
+      "correct_id": "oel",
+      "hint": "Ö wie Öl (mit zwei Punkten auf dem O)!"
+    },
+    {
+      "id": "q29",
+      "type": "multiple_choice",
+      "prompt": "Ü wie ... – Was siehst du auf dem Bild?",
+      "speak_text": "die Überraschung",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🎁",
+      "options": [
+        { "id": "uhr", "label": "die Uhr" },
+        { "id": "yacht", "label": "die Yacht" },
+        { "id": "ueberraschung", "label": "die Überraschung" }
+      ],
+      "correct_id": "ueberraschung",
+      "hint": "Ü wie Überraschung (mit zwei Punkten auf dem U)!"
+    },
+    {
+      "id": "q30",
+      "type": "multiple_choice",
+      "prompt": "ß wie in ... – Was siehst du auf dem Bild?",
+      "speak_text": "der Fuß",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🦶",
+      "options": [
+        { "id": "nase", "label": "die Nase" },
+        { "id": "fuss", "label": "der Fuß" },
+        { "id": "fisch", "label": "der Fisch" }
+      ],
+      "correct_id": "fuss",
+      "hint": "Das Eszett (ß) steht am Ende von Fuß!"
+    }
+  ]
+}

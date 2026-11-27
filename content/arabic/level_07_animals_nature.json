@@ -1,0 +1,179 @@
+{
+  "id": "arabic-07-animals-nature",
+  "category": "arabic",
+  "order": 7,
+  "title": "الْحَيَوَانَاتُ وَالطَّبِيعَة",
+  "subtitle": "اِكْتَشِفْ أَسْمَاءَ الْحَيَوَانَاتِ وَالطَّبِيعَة!",
+  "age_range": "4-7",
+  "icon": "🦒",
+  "theme_color": "#16A34A",
+  "rtl": true,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "مَا اسْمُ هَذَا الْحَيَوَان؟",
+      "speak_text": "فِيل",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐘",
+      "options": [
+        { "id": "fil", "label": "فِيل" },
+        { "id": "arnab", "label": "أَرْنَب" },
+        { "id": "nahla", "label": "نَحْلَة" }
+      ],
+      "correct_id": "fil",
+      "hint": "حَيَوَانٌ كَبِيرٌ لَهُ خُرْطُومٌ طَوِيل: فِيل"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "مَا اسْمُ هَذَا الْحَيَوَان؟",
+      "speak_text": "زَرَافَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🦒",
+      "options": [
+        { "id": "fil", "label": "فِيل" },
+        { "id": "zarafa", "label": "زَرَافَة" },
+        { "id": "farasha", "label": "فَرَاشَة" }
+      ],
+      "correct_id": "zarafa",
+      "hint": "لَهَا رَقَبَةٌ طَوِيلَةٌ جِدًّا: زَرَافَة"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "مَا اسْمُ هَذَا الْحَيَوَان؟",
+      "speak_text": "أَرْنَب",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐰",
+      "options": [
+        { "id": "usfur", "label": "عُصْفُور" },
+        { "id": "fil", "label": "فِيل" },
+        { "id": "arnab", "label": "أَرْنَب" }
+      ],
+      "correct_id": "arnab",
+      "hint": "يَقْفِزُ وَيُحِبُّ الْجَزَر: أَرْنَب"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذَا الطَّائِرُ الصَّغِير؟",
+      "speak_text": "عُصْفُور",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐦",
+      "options": [
+        { "id": "usfur", "label": "عُصْفُور" },
+        { "id": "arnab", "label": "أَرْنَب" },
+        { "id": "shajara", "label": "شَجَرَة" }
+      ],
+      "correct_id": "usfur",
+      "hint": "يَطِيرُ فِي السَّمَاءِ وَيُغَرِّد: عُصْفُور"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الْحَشَرَةُ النَّشِيطَة؟",
+      "speak_text": "نَحْلَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐝",
+      "options": [
+        { "id": "farasha", "label": "فَرَاشَة" },
+        { "id": "nahla", "label": "نَحْلَة" },
+        { "id": "zahra", "label": "زَهْرَة" },
+        { "id": "najma", "label": "نَجْمَة" }
+      ],
+      "correct_id": "nahla",
+      "hint": "تَصْنَعُ الْعَسَلَ اللَّذِيذ: نَحْلَة"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَةُ الْجَمِيلَة؟",
+      "speak_text": "فَرَاشَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🦋",
+      "options": [
+        { "id": "nahla", "label": "نَحْلَة" },
+        { "id": "usfur", "label": "عُصْفُور" },
+        { "id": "farasha", "label": "فَرَاشَة" },
+        { "id": "sahaba", "label": "سَحَابَة" }
+      ],
+      "correct_id": "farasha",
+      "hint": "لَهَا أَجْنِحَةٌ مُلَوَّنَة: فَرَاشَة"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "شَجَرَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌳",
+      "options": [
+        { "id": "shajara", "label": "شَجَرَة" },
+        { "id": "zahra", "label": "زَهْرَة" },
+        { "id": "sahaba", "label": "سَحَابَة" },
+        { "id": "zarafa", "label": "زَرَافَة" }
+      ],
+      "correct_id": "shajara",
+      "hint": "كَبِيرَةٌ وَخَضْرَاءُ وَلَهَا أَوْرَاق: شَجَرَة"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "زَهْرَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌸",
+      "options": [
+        { "id": "shajara", "label": "شَجَرَة" },
+        { "id": "zahra", "label": "زَهْرَة" },
+        { "id": "najma", "label": "نَجْمَة" },
+        { "id": "farasha", "label": "فَرَاشَة" }
+      ],
+      "correct_id": "zahra",
+      "hint": "رَائِحَتُهَا جَمِيلَةٌ فِي الْحَدِيقَة: زَهْرَة"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ فِي السَّمَاء؟",
+      "speak_text": "سَحَابَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "☁️",
+      "options": [
+        { "id": "najma", "label": "نَجْمَة" },
+        { "id": "shajara", "label": "شَجَرَة" },
+        { "id": "sahaba", "label": "سَحَابَة" },
+        { "id": "fil", "label": "فِيل" }
+      ],
+      "correct_id": "sahaba",
+      "hint": "تَحْمِلُ الْمَطَرَ فِي السَّمَاء: سَحَابَة"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الَّتِي تَلْمَعُ لَيْلًا؟",
+      "speak_text": "نَجْمَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "⭐",
+      "options": [
+        { "id": "sahaba", "label": "سَحَابَة" },
+        { "id": "zahra", "label": "زَهْرَة" },
+        { "id": "nahla", "label": "نَحْلَة" },
+        { "id": "najma", "label": "نَجْمَة" }
+      ],
+      "correct_id": "najma",
+      "hint": "تَتَلَأْلَأُ فِي السَّمَاءِ لَيْلًا: نَجْمَة"
+    }
+  ]
+}

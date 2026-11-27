@@ -1,0 +1,193 @@
+{
+  "id": "math-05-multiplication",
+  "category": "math",
+  "order": 5,
+  "title": "Kleines Einmaleins",
+  "subtitle": "Malnehmen mit 2, 3, 4, 5 und 10!",
+  "age_range": "7-8",
+  "icon": "✖️",
+  "theme_color": "#9333EA",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Sterne sind 2 × 3?",
+      "speak_text": "Wie viel ist zwei mal drei?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "2 × 3 = ?",
+      "visual_grid": { "rows": 2, "cols": 3, "icon": "⭐" },
+      "options": [
+        { "id": "5", "label": "5" },
+        { "id": "6", "label": "6" },
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" }
+      ],
+      "correct_id": "6",
+      "hint": "2 Reihen mit je 3 Sternen: 3 + 3 = 6!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Äpfel sind 2 × 6?",
+      "speak_text": "Wie viel ist zwei mal sechs?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "2 × 6 = ?",
+      "visual_grid": { "rows": 2, "cols": 6, "icon": "🍎" },
+      "options": [
+        { "id": "10", "label": "10" },
+        { "id": "12", "label": "12" },
+        { "id": "14", "label": "14" },
+        { "id": "8", "label": "8" }
+      ],
+      "correct_id": "12",
+      "hint": "Das Doppelte von 6 ist 12!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Sterne sind 3 × 4?",
+      "speak_text": "Wie viel ist drei mal vier?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "3 × 4 = ?",
+      "visual_grid": { "rows": 3, "cols": 4, "icon": "⭐" },
+      "options": [
+        { "id": "9", "label": "9" },
+        { "id": "10", "label": "10" },
+        { "id": "12", "label": "12" },
+        { "id": "16", "label": "16" }
+      ],
+      "correct_id": "12",
+      "hint": "3 Reihen mit je 4 Sternen: 4 + 4 + 4 = 12!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Erdbeeren sind 3 × 5?",
+      "speak_text": "Wie viel ist drei mal fünf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "3 × 5 = ?",
+      "visual_grid": { "rows": 3, "cols": 5, "icon": "🍓" },
+      "options": [
+        { "id": "12", "label": "12" },
+        { "id": "15", "label": "15" },
+        { "id": "18", "label": "18" },
+        { "id": "20", "label": "20" }
+      ],
+      "correct_id": "15",
+      "hint": "5 + 5 + 5 = 15!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Luftballons sind 4 × 3?",
+      "speak_text": "Wie viel ist vier mal drei?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "4 × 3 = ?",
+      "visual_grid": { "rows": 4, "cols": 3, "icon": "🎈" },
+      "options": [
+        { "id": "10", "label": "10" },
+        { "id": "12", "label": "12" },
+        { "id": "14", "label": "14" },
+        { "id": "16", "label": "16" }
+      ],
+      "correct_id": "12",
+      "hint": "4 × 3 ist genau so viel wie 3 × 4 = 12!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Blumen sind 4 × 5?",
+      "speak_text": "Wie viel ist vier mal fünf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "4 × 5 = ?",
+      "visual_grid": { "rows": 4, "cols": 5, "icon": "🌸" },
+      "options": [
+        { "id": "15", "label": "15" },
+        { "id": "18", "label": "18" },
+        { "id": "20", "label": "20" },
+        { "id": "25", "label": "25" }
+      ],
+      "correct_id": "20",
+      "hint": "5, 10, 15, 20!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Fische sind 5 × 4?",
+      "speak_text": "Wie viel ist fünf mal vier?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "5 × 4 = ?",
+      "visual_grid": { "rows": 5, "cols": 4, "icon": "🐟" },
+      "options": [
+        { "id": "16", "label": "16" },
+        { "id": "20", "label": "20" },
+        { "id": "24", "label": "24" },
+        { "id": "25", "label": "25" }
+      ],
+      "correct_id": "20",
+      "hint": "Tauschaufgabe zu 4 × 5 = 20!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Sterne sind 5 × 6?",
+      "speak_text": "Wie viel ist fünf mal sechs?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "5 × 6 = ?",
+      "visual_grid": { "rows": 5, "cols": 6, "icon": "⭐" },
+      "options": [
+        { "id": "25", "label": "25" },
+        { "id": "28", "label": "28" },
+        { "id": "30", "label": "30" },
+        { "id": "35", "label": "35" }
+      ],
+      "correct_id": "30",
+      "hint": "Zähle in 5er-Schritten: 5, 10, 15, 20, 25, 30!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Münzen sind 3 × 10?",
+      "speak_text": "Wie viel ist drei mal zehn?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "3 × 10 = ?",
+      "visual_grid": { "rows": 3, "cols": 10, "icon": "🪙" },
+      "options": [
+        { "id": "13", "label": "13" },
+        { "id": "20", "label": "20" },
+        { "id": "30", "label": "30" },
+        { "id": "40", "label": "40" }
+      ],
+      "correct_id": "30",
+      "hint": "Bei mal 10 hängst du eine Null an: 30!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Wie viele Sterne sind 5 × 10?",
+      "speak_text": "Wie viel ist fünf mal zehn?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "5 × 10 = ?",
+      "visual_grid": { "rows": 5, "cols": 10, "icon": "⭐" },
+      "options": [
+        { "id": "15", "label": "15" },
+        { "id": "40", "label": "40" },
+        { "id": "50", "label": "50" },
+        { "id": "60", "label": "60" }
+      ],
+      "correct_id": "50",
+      "hint": "Zähle in 10er-Schritten: 10, 20, 30, 40, 50!"
+    }
+  ]
+}

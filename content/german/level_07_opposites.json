@@ -1,0 +1,179 @@
+{
+  "id": "german-07-opposites",
+  "category": "german",
+  "order": 7,
+  "title": "Gegenteile",
+  "subtitle": "Finde immer das genaue Gegenteil!",
+  "age_range": "5-7",
+  "icon": "🔄",
+  "theme_color": "#0EA5E9",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von GROSS?",
+      "speak_text": "Was ist das Gegenteil von groß?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐘 ↔️ 🐭",
+      "options": [
+        { "id": "klein", "label": "klein" },
+        { "id": "warm", "label": "warm" },
+        { "id": "schnell", "label": "schnell" }
+      ],
+      "correct_id": "klein",
+      "hint": "Der Elefant ist groß, die Maus ist klein!"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von HEISS?",
+      "speak_text": "Was ist das Gegenteil von heiß?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🔥 ↔️ 🧊",
+      "options": [
+        { "id": "laut", "label": "laut" },
+        { "id": "kalt", "label": "kalt" },
+        { "id": "hell", "label": "hell" }
+      ],
+      "correct_id": "kalt",
+      "hint": "Feuer ist heiß, Eis ist kalt!"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von TAG?",
+      "speak_text": "Was ist das Gegenteil von Tag?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "☀️ ↔️ 🌙",
+      "options": [
+        { "id": "sonne", "label": "Sonne" },
+        { "id": "sommer", "label": "Sommer" },
+        { "id": "nacht", "label": "Nacht" }
+      ],
+      "correct_id": "nacht",
+      "hint": "Am Tag scheint die Sonne, in der Nacht der Mond!"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von SCHNELL?",
+      "speak_text": "Was ist das Gegenteil von schnell?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐆 ↔️ 🐢",
+      "options": [
+        { "id": "langsam", "label": "langsam" },
+        { "id": "hoch", "label": "hoch" },
+        { "id": "nass", "label": "nass" }
+      ],
+      "correct_id": "langsam",
+      "hint": "Die Schildkröte geht ganz langsam!"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von LAUT?",
+      "speak_text": "Was ist das Gegenteil von laut?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "📢 ↔️ 🤫",
+      "options": [
+        { "id": "stark", "label": "stark" },
+        { "id": "leise", "label": "leise" },
+        { "id": "voll", "label": "voll" },
+        { "id": "kurz", "label": "kurz" }
+      ],
+      "correct_id": "leise",
+      "hint": "Pssst! Flüstern ist ganz leise!"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von VOLL?",
+      "speak_text": "Was ist das Gegenteil von voll?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🥛 ↔️ 🫙",
+      "options": [
+        { "id": "leer", "label": "leer" },
+        { "id": "kalt", "label": "kalt" },
+        { "id": "lang", "label": "lang" },
+        { "id": "dunkel", "label": "dunkel" }
+      ],
+      "correct_id": "leer",
+      "hint": "Wenn nichts mehr im Glas ist, ist es leer!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von OBEN?",
+      "speak_text": "Was ist das Gegenteil von oben?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "⬆️ ↔️ ⬇️",
+      "options": [
+        { "id": "links", "label": "links" },
+        { "id": "unten", "label": "unten" },
+        { "id": "vorne", "label": "vorne" },
+        { "id": "innen", "label": "innen" }
+      ],
+      "correct_id": "unten",
+      "hint": "Der Pfeil zeigt nach unten!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von NASS?",
+      "speak_text": "Was ist das Gegenteil von nass?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌧️ ↔️ 🏜️",
+      "options": [
+        { "id": "trocken", "label": "trocken" },
+        { "id": "kalt", "label": "kalt" },
+        { "id": "klein", "label": "klein" },
+        { "id": "leise", "label": "leise" }
+      ],
+      "correct_id": "trocken",
+      "hint": "Nach dem Abtrocknen bist du wieder trocken!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von HELL?",
+      "speak_text": "Was ist das Gegenteil von hell?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "💡 ↔️ 🌑",
+      "options": [
+        { "id": "warm", "label": "warm" },
+        { "id": "leicht", "label": "leicht" },
+        { "id": "dunkel", "label": "dunkel" },
+        { "id": "alt", "label": "alt" }
+      ],
+      "correct_id": "dunkel",
+      "hint": "Wenn das Licht aus ist, wird es dunkel!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Was ist das Gegenteil von LANG?",
+      "speak_text": "Was ist das Gegenteil von lang?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "📏 ↔️ ✏️",
+      "options": [
+        { "id": "kurz", "label": "kurz" },
+        { "id": "dick", "label": "dick" },
+        { "id": "schwer", "label": "schwer" },
+        { "id": "hart", "label": "hart" }
+      ],
+      "correct_id": "kurz",
+      "hint": "Nicht lang, sondern kurz!"
+    }
+  ]
+}

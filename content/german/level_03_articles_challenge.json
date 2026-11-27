@@ -1,0 +1,183 @@
+{
+  "id": "german-03-articles-challenge",
+  "category": "german",
+  "order": 3,
+  "title": "Artikel-Profi",
+  "subtitle": "Knifflige Wörter richtig sortieren!",
+  "age_range": "6-8",
+  "icon": "🏆",
+  "theme_color": "#DC2626",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Mädchen",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "👧",
+      "display_word": "Mädchen",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "das",
+      "hint": "Wörter auf -chen haben immer 'das': das Mädchen!"
+    },
+    {
+      "id": "q2",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Käse",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🧀",
+      "display_word": "Käse",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "der",
+      "hint": "Der Käse (blau)!"
+    },
+    {
+      "id": "q3",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Butter",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🧈",
+      "display_word": "Butter",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "die",
+      "hint": "Die Butter (rot)!"
+    },
+    {
+      "id": "q4",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Brot",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍞",
+      "display_word": "Brot",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "das",
+      "hint": "Das Brot (grün)!"
+    },
+    {
+      "id": "q5",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Löffel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🥄",
+      "display_word": "Löffel",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "der",
+      "hint": "Der Löffel (blau)!"
+    },
+    {
+      "id": "q6",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Gabel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍴",
+      "display_word": "Gabel",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "die",
+      "hint": "Die Gabel (rot)!"
+    },
+    {
+      "id": "q7",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Messer",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🔪",
+      "display_word": "Messer",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "das",
+      "hint": "Das Messer (grün)!"
+    },
+    {
+      "id": "q8",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Mond",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌙",
+      "display_word": "Mond",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "der",
+      "hint": "Der Mond leuchtet nachts (blau)!"
+    },
+    {
+      "id": "q9",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Sonne",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "☀️",
+      "display_word": "Sonne",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "die",
+      "hint": "Die Sonne scheint am Tag (rot)!"
+    },
+    {
+      "id": "q10",
+      "type": "category_sort",
+      "prompt": "Welcher Artikel passt?",
+      "speak_text": "Fenster",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🪟",
+      "display_word": "Fenster",
+      "buckets": [
+        { "id": "der", "label": "der", "color": "#2563EB" },
+        { "id": "die", "label": "die", "color": "#DC2626" },
+        { "id": "das", "label": "das", "color": "#16A34A" }
+      ],
+      "correct_bucket": "das",
+      "hint": "Das Fenster (grün)!"
+    }
+  ]
+}

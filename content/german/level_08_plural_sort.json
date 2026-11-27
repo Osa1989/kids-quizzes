@@ -1,0 +1,173 @@
+{
+  "id": "german-08-plural-sort",
+  "category": "german",
+  "order": 8,
+  "title": "Eins oder Viele?",
+  "subtitle": "Sortiere Einzahl und Mehrzahl!",
+  "age_range": "6-8",
+  "icon": "🧺",
+  "theme_color": "#059669",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "ein Apfel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎",
+      "display_word": "ein Apfel",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "singular",
+      "hint": "Es ist nur ein einziger Apfel!"
+    },
+    {
+      "id": "q2",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "viele Äpfel",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🍎🍎🍎",
+      "display_word": "viele Äpfel",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "plural",
+      "hint": "Äpfel ist die Mehrzahl!"
+    },
+    {
+      "id": "q3",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "die Hunde",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐶🐶",
+      "display_word": "die Hunde",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "plural",
+      "hint": "Mehrere Hunde = Viele!"
+    },
+    {
+      "id": "q4",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "der Hund",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐶",
+      "display_word": "der Hund",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "singular",
+      "hint": "Nur ein Hund = Eins!"
+    },
+    {
+      "id": "q5",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "die Häuser",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🏠🏠🏠",
+      "display_word": "die Häuser",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "plural",
+      "hint": "Ein Haus, viele Häuser!"
+    },
+    {
+      "id": "q6",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "das Haus",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🏠",
+      "display_word": "das Haus",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "singular",
+      "hint": "Nur ein Haus = Eins!"
+    },
+    {
+      "id": "q7",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "die Katzen",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🐱🐱🐱",
+      "display_word": "die Katzen",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "plural",
+      "hint": "Eine Katze, viele Katzen!"
+    },
+    {
+      "id": "q8",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "das Buch",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "📖",
+      "display_word": "das Buch",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "singular",
+      "hint": "Ein Buch = Eins!"
+    },
+    {
+      "id": "q9",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "die Bücher",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "📚",
+      "display_word": "die Bücher",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "plural",
+      "hint": "Ein Buch, viele Bücher!"
+    },
+    {
+      "id": "q10",
+      "type": "category_sort",
+      "prompt": "Ist das Eins (Einzahl) oder Viele (Mehrzahl)?",
+      "speak_text": "die Blume",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "🌸",
+      "display_word": "die Blume",
+      "buckets": [
+        { "id": "singular", "label": "1 · Eins", "color": "#2563EB" },
+        { "id": "plural", "label": "✨ Viele", "color": "#16A34A" }
+      ],
+      "correct_bucket": "singular",
+      "hint": "Nur eine Blume = Eins!"
+    }
+  ]
+}

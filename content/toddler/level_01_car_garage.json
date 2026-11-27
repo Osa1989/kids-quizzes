@@ -1,0 +1,117 @@
+{
+  "id": "toddler-01-car-garage",
+  "category": "toddler",
+  "order": 1,
+  "title": "Auto-Werkstatt",
+  "subtitle": "Baue Autos, Busse und Traktoren!",
+  "age_range": "1-3",
+  "icon": "🚗",
+  "theme_color": "#EF4444",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "vehicle_builder",
+      "prompt": "Baue das rote Auto!",
+      "speak_text": "Baue das rote Auto!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "car",
+      "vehicle_name": "Auto",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "car_body", "label": "Karosserie", "color": "#EF4444" },
+        { "id": "roof", "slot_id": "roof", "part_kind": "car_roof", "label": "Dach", "color": "#38BDF8" },
+        { "id": "w1", "slot_id": "wheel_left", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" },
+        { "id": "w2", "slot_id": "wheel_right", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" }
+      ],
+      "hint": "Ziehe jedes Teil auf seinen Platz oder tippe es an!"
+    },
+    {
+      "id": "q2",
+      "type": "vehicle_builder",
+      "prompt": "Baue die Feuerwehr!",
+      "speak_text": "Tatütata! Baue die Feuerwehr!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "fire_truck",
+      "vehicle_name": "Feuerwehr",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "truck_body", "label": "Auto", "color": "#DC2626" },
+        { "id": "ladder", "slot_id": "ladder", "part_kind": "ladder", "label": "Leiter", "color": "#FACC15" },
+        { "id": "siren", "slot_id": "siren", "part_kind": "siren", "label": "Blaulicht", "color": "#2563EB" },
+        { "id": "w1", "slot_id": "wheel_left", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" },
+        { "id": "w2", "slot_id": "wheel_right", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" }
+      ],
+      "hint": "Die Leiter kommt oben auf die Feuerwehr!"
+    },
+    {
+      "id": "q3",
+      "type": "vehicle_builder",
+      "prompt": "Baue den gelben Bus!",
+      "speak_text": "Baue den gelben Bus!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "bus",
+      "vehicle_name": "Bus",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "bus_body", "label": "Bus", "color": "#F59E0B" },
+        { "id": "windows", "slot_id": "windows", "part_kind": "windows", "label": "Fenster", "color": "#7DD3FC" },
+        { "id": "w1", "slot_id": "wheel_left", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" },
+        { "id": "w2", "slot_id": "wheel_right", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" }
+      ],
+      "hint": "Die Fenster kommen in den Bus und die Räder nach unten!"
+    },
+    {
+      "id": "q4",
+      "type": "vehicle_builder",
+      "prompt": "Baue den Kipplaster!",
+      "speak_text": "Baue den Kipplaster!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "dump_truck",
+      "vehicle_name": "Kipplaster",
+      "parts": [
+        { "id": "cab", "slot_id": "cab", "part_kind": "truck_cab", "label": "Fahrerhaus", "color": "#2563EB" },
+        { "id": "bed", "slot_id": "bed", "part_kind": "dump_bed", "label": "Mulde", "color": "#FACC15" },
+        { "id": "w1", "slot_id": "wheel_left", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" },
+        { "id": "w2", "slot_id": "wheel_right", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" }
+      ],
+      "hint": "Die gelbe Mulde transportiert Sand!"
+    },
+    {
+      "id": "q5",
+      "type": "vehicle_builder",
+      "prompt": "Baue den grünen Traktor!",
+      "speak_text": "Baue den grünen Traktor!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "tractor",
+      "vehicle_name": "Traktor",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "tractor_body", "label": "Motor", "color": "#16A34A" },
+        { "id": "cab", "slot_id": "cab", "part_kind": "tractor_cab", "label": "Kabine", "color": "#22C55E" },
+        { "id": "big_wheel", "slot_id": "wheel_big", "part_kind": "wheel_big", "label": "Großes Rad", "color": "#1E293B" },
+        { "id": "small_wheel", "slot_id": "wheel_small", "part_kind": "wheel", "label": "Kleines Rad", "color": "#1E293B" }
+      ],
+      "hint": "Hinten hat der Traktor ein ganz großes Rad!"
+    },
+    {
+      "id": "q6",
+      "type": "vehicle_builder",
+      "prompt": "Baue das Polizeiauto!",
+      "speak_text": "Baue das Polizeiauto!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "vehicle": "police_car",
+      "vehicle_name": "Polizeiauto",
+      "parts": [
+        { "id": "body", "slot_id": "body", "part_kind": "car_body", "label": "Auto", "color": "#1D4ED8" },
+        { "id": "roof", "slot_id": "roof", "part_kind": "car_roof", "label": "Dach", "color": "#E2E8F0" },
+        { "id": "siren", "slot_id": "siren", "part_kind": "siren", "label": "Blaulicht", "color": "#38BDF8" },
+        { "id": "w1", "slot_id": "wheel_left", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" },
+        { "id": "w2", "slot_id": "wheel_right", "part_kind": "wheel", "label": "Rad", "color": "#1E293B" }
+      ],
+      "hint": "Setze das Blaulicht ganz nach oben!"
+    }
+  ]
+}

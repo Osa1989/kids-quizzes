@@ -1,0 +1,178 @@
+{
+  "id": "math-02-addition-10",
+  "category": "math",
+  "order": 2,
+  "title": "Plus bis 10",
+  "subtitle": "Zähle zusammen und rechne!",
+  "age_range": "5-6",
+  "icon": "➕",
+  "theme_color": "#10B981",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "visual_count",
+      "prompt": "Wie viele Äpfel sind es zusammen?",
+      "speak_text": "Zwei plus eins. Wie viele Äpfel sind es zusammen?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [
+        { "icon": "🍎", "count": 2 },
+        { "icon": "🍎", "count": 1 }
+      ],
+      "operator": "+",
+      "choices": [2, 3, 4],
+      "correct_answer": 3,
+      "hint": "2 + 1 = 3"
+    },
+    {
+      "id": "q2",
+      "type": "visual_count",
+      "prompt": "Wie viele Äpfel sind es zusammen?",
+      "speak_text": "Drei plus zwei. Wie viele Äpfel sind es zusammen?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [
+        { "icon": "🍎", "count": 3 },
+        { "icon": "🍎", "count": 2 }
+      ],
+      "operator": "+",
+      "choices": [4, 5, 6],
+      "correct_answer": 5,
+      "hint": "3 + 2 = 5"
+    },
+    {
+      "id": "q3",
+      "type": "visual_count",
+      "prompt": "Wie viele Sterne sind es zusammen?",
+      "speak_text": "Vier plus zwei. Wie viele Sterne sind es zusammen?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [
+        { "icon": "⭐", "count": 4 },
+        { "icon": "⭐", "count": 2 }
+      ],
+      "operator": "+",
+      "choices": [5, 6, 7, 8],
+      "correct_answer": 6,
+      "hint": "4 + 2 = 6"
+    },
+    {
+      "id": "q4",
+      "type": "visual_count",
+      "prompt": "Wie viele Erdbeeren sind es zusammen?",
+      "speak_text": "Drei plus vier. Wie viele Erdbeeren sind es zusammen?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [
+        { "icon": "🍓", "count": 3 },
+        { "icon": "🍓", "count": 4 }
+      ],
+      "operator": "+",
+      "choices": [6, 7, 8, 9],
+      "correct_answer": 7,
+      "hint": "3 + 4 = 7"
+    },
+    {
+      "id": "q5",
+      "type": "visual_count",
+      "prompt": "Wie viele Luftballons sind es zusammen?",
+      "speak_text": "Fünf plus drei. Wie viele Luftballons sind es zusammen?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual_groups": [
+        { "icon": "🎈", "count": 5 },
+        { "icon": "🎈", "count": 3 }
+      ],
+      "operator": "+",
+      "choices": [7, 8, 9, 10],
+      "correct_answer": 8,
+      "hint": "5 + 3 = 8"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "Rechne aus!",
+      "speak_text": "Wie viel ist zwei plus drei?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "2 + 3 = ?",
+      "options": [
+        { "id": "4", "label": "4" },
+        { "id": "5", "label": "5" },
+        { "id": "6", "label": "6" },
+        { "id": "7", "label": "7" }
+      ],
+      "correct_id": "5",
+      "hint": "Zähle von 2 drei Schritte weiter: 3, 4, 5!"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "Rechne aus!",
+      "speak_text": "Wie viel ist vier plus vier?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "4 + 4 = ?",
+      "options": [
+        { "id": "6", "label": "6" },
+        { "id": "7", "label": "7" },
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" }
+      ],
+      "correct_id": "8",
+      "hint": "Das Doppelte von 4 ist 8!"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "Rechne aus!",
+      "speak_text": "Wie viel ist sechs plus drei?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "6 + 3 = ?",
+      "options": [
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" },
+        { "id": "10", "label": "10" },
+        { "id": "7", "label": "7" }
+      ],
+      "correct_id": "9",
+      "hint": "6 plus 3 ergibt 9!"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "Rechne aus!",
+      "speak_text": "Wie viel ist fünf plus fünf?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "5 + 5 = ?",
+      "options": [
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" },
+        { "id": "10", "label": "10" },
+        { "id": "11", "label": "11" }
+      ],
+      "correct_id": "10",
+      "hint": "Zwei Hände mit je 5 Fingern sind 10!"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "Rechne aus!",
+      "speak_text": "Wie viel ist sieben plus zwei?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "visual": "7 + 2 = ?",
+      "options": [
+        { "id": "8", "label": "8" },
+        { "id": "9", "label": "9" },
+        { "id": "10", "label": "10" },
+        { "id": "6", "label": "6" }
+      ],
+      "correct_id": "9",
+      "hint": "Nach 7 kommen 8 und 9!"
+    }
+  ]
+}

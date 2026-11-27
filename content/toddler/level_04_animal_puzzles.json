@@ -1,0 +1,133 @@
+{
+  "id": "toddler-04-animal-puzzles",
+  "category": "toddler",
+  "order": 4,
+  "title": "Tier- & Bilder-Puzzle",
+  "subtitle": "Finde die Schatten von Tieren und Obst!",
+  "age_range": "1-3",
+  "icon": "🦁",
+  "theme_color": "#10B981",
+  "rtl": false,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shape_puzzle",
+      "prompt": "Wo gehören Katze und Hund hin?",
+      "speak_text": "Wo gehören Katze und Hund hin?",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Haustiere",
+      "pieces": [
+        { "id": "cat", "label": "Katze", "visual": "🐱", "color": "#F59E0B" },
+        { "id": "dog", "label": "Hund", "visual": "🐶", "color": "#3B82F6" }
+      ],
+      "hint": "Schau genau auf den Schatten!"
+    },
+    {
+      "id": "q2",
+      "type": "shape_puzzle",
+      "prompt": "Lege Apfel und Banane richtig hin!",
+      "speak_text": "Lege Apfel und Banane richtig hin!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Leckeres Obst",
+      "pieces": [
+        { "id": "apple", "label": "Apfel", "visual": "🍎", "color": "#EF4444" },
+        { "id": "banana", "label": "Banane", "visual": "🍌", "color": "#EAB308" }
+      ],
+      "hint": "Roter Apfel und gelbe Banane!"
+    },
+    {
+      "id": "q3",
+      "type": "shape_puzzle",
+      "prompt": "Finde die 3 Bauernhof-Tiere!",
+      "speak_text": "Finde die drei Bauernhof-Tiere!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Bauernhof",
+      "pieces": [
+        { "id": "cow", "label": "Kuh", "visual": "🐄", "color": "#10B981" },
+        { "id": "pig", "label": "Schwein", "visual": "🐷", "color": "#EC4899" },
+        { "id": "duck", "label": "Ente", "visual": "🦆", "color": "#F59E0B" }
+      ],
+      "hint": "Muh, Oink und Quak!"
+    },
+    {
+      "id": "q4",
+      "type": "shape_puzzle",
+      "prompt": "Finde die 3 Safari-Tiere!",
+      "speak_text": "Finde die drei Safari-Tiere!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Safari",
+      "pieces": [
+        { "id": "lion", "label": "Löwe", "visual": "🦁", "color": "#F97316" },
+        { "id": "elephant", "label": "Elefant", "visual": "🐘", "color": "#6366F1" },
+        { "id": "giraffe", "label": "Giraffe", "visual": "🦒", "color": "#EAB308" }
+      ],
+      "hint": "Die Giraffe hat einen ganz langen Hals!"
+    },
+    {
+      "id": "q5",
+      "type": "shape_puzzle",
+      "prompt": "Setze die Meerestiere ins Wasser!",
+      "speak_text": "Setze die Meerestiere ins Wasser!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Im Meer",
+      "pieces": [
+        { "id": "fish", "label": "Fisch", "visual": "🐟", "color": "#0EA5E9" },
+        { "id": "octopus", "label": "Krake", "visual": "🐙", "color": "#EC4899" },
+        { "id": "whale", "label": "Wal", "visual": "🐳", "color": "#2563EB" }
+      ],
+      "hint": "Alle drei schwimmen im blauen Meer!"
+    },
+    {
+      "id": "q6",
+      "type": "shape_puzzle",
+      "prompt": "Setze die 3 Fahrzeuge auf die Straße!",
+      "speak_text": "Setze die drei Fahrzeuge auf die Straße!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Unterwegs",
+      "pieces": [
+        { "id": "car", "label": "Auto", "visual": "🚗", "color": "#EF4444" },
+        { "id": "bus", "label": "Bus", "visual": "🚌", "color": "#F59E0B" },
+        { "id": "plane", "label": "Flugzeug", "visual": "✈️", "color": "#0EA5E9" }
+      ],
+      "hint": "Brumm, brumm und wusch!"
+    },
+    {
+      "id": "q7",
+      "type": "shape_puzzle",
+      "prompt": "Ordne die 4 Obst-Sorten zu!",
+      "speak_text": "Ordne die vier Obst-Sorten zu!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Obstkorb",
+      "pieces": [
+        { "id": "strawberry", "label": "Erdbeere", "visual": "🍓", "color": "#EF4444" },
+        { "id": "grapes", "label": "Trauben", "visual": "🍇", "color": "#8B5CF6" },
+        { "id": "orange", "label": "Orange", "visual": "🍊", "color": "#F97316" },
+        { "id": "watermelon", "label": "Melone", "visual": "🍉", "color": "#16A34A" }
+      ],
+      "hint": "Mmmh, wie lecker!"
+    },
+    {
+      "id": "q8",
+      "type": "shape_puzzle",
+      "prompt": "Finde die 4 Wetter-Bilder!",
+      "speak_text": "Finde die vier Wetter-Bilder!",
+      "speak_lang": "de-DE",
+      "audio_file": null,
+      "theme": "Am Himmel",
+      "pieces": [
+        { "id": "sun", "label": "Sonne", "visual": "☀️", "color": "#F59E0B" },
+        { "id": "rainbow", "label": "Regenbogen", "visual": "🌈", "color": "#EC4899" },
+        { "id": "cloud", "label": "Wolke", "visual": "☁️", "color": "#38BDF8" },
+        { "id": "moon", "label": "Mond", "visual": "🌙", "color": "#6366F1" }
+      ],
+      "hint": "Sonne, Wolke, Regenbogen und Mond!"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "arabic-04-everyday-words",
+  "category": "arabic",
+  "order": 4,
+  "title": "كَلِمَاتِي الْيَوْمِيَّة",
+  "subtitle": "طَابِقِ الصُّورَةَ مَعَ الْكَلِمَةِ الصَّحِيحَة!",
+  "age_range": "5-8",
+  "icon": "🌟",
+  "theme_color": "#F59E0B",
+  "rtl": true,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "قِطَّة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐱",
+      "options": [
+        { "id": "qitta", "label": "قِطَّة" },
+        { "id": "kalb", "label": "كَلْب" },
+        { "id": "samaka", "label": "سَمَكَة" }
+      ],
+      "correct_id": "qitta",
+      "hint": "هَذِهِ قِطَّةٌ لَطِيفَة: قِطَّة"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "بَيْت",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🏠",
+      "options": [
+        { "id": "kitab", "label": "كِتَاب" },
+        { "id": "bayt", "label": "بَيْت" },
+        { "id": "sayyara", "label": "سَيَّارَة" }
+      ],
+      "correct_id": "bayt",
+      "hint": "نَسْكُنُ فِي الْبَيْت: بَيْت"
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "شَمْس",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "☀️",
+      "options": [
+        { "id": "qamar", "label": "قَمَر" },
+        { "id": "maa", "label": "مَاء" },
+        { "id": "shams", "label": "شَمْس" }
+      ],
+      "correct_id": "shams",
+      "hint": "تُشْرِقُ فِي الصَّبَاح: شَمْس"
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "قَمَر",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🌙",
+      "options": [
+        { "id": "qamar", "label": "قَمَر" },
+        { "id": "shams", "label": "شَمْس" },
+        { "id": "tuffaha", "label": "تُفَّاحَة" }
+      ],
+      "correct_id": "qamar",
+      "hint": "يَظْهَرُ فِي السَّمَاءِ لَيْلًا: قَمَر"
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "سَيَّارَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🚗",
+      "options": [
+        { "id": "bayt", "label": "بَيْت" },
+        { "id": "sayyara", "label": "سَيَّارَة" },
+        { "id": "kitab", "label": "كِتَاب" },
+        { "id": "qitta", "label": "قِطَّة" }
+      ],
+      "correct_id": "sayyara",
+      "hint": "تَمْشِي عَلَى الطَّرِيق: سَيَّارَة"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "تُفَّاحَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🍎",
+      "options": [
+        { "id": "samaka", "label": "سَمَكَة" },
+        { "id": "maa", "label": "مَاء" },
+        { "id": "tuffaha", "label": "تُفَّاحَة" },
+        { "id": "qamar", "label": "قَمَر" }
+      ],
+      "correct_id": "tuffaha",
+      "hint": "فَاكِهَةٌ حَمْرَاءُ لَذِيذَة: تُفَّاحَة"
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "كِتَاب",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "📖",
+      "options": [
+        { "id": "kitab", "label": "كِتَاب" },
+        { "id": "bayt", "label": "بَيْت" },
+        { "id": "kalb", "label": "كَلْب" },
+        { "id": "shams", "label": "شَمْس" }
+      ],
+      "correct_id": "kitab",
+      "hint": "نَقْرَأُ فِيهِ الْقِصَص: كِتَاب"
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "مَاء",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "💧",
+      "options": [
+        { "id": "shams", "label": "شَمْس" },
+        { "id": "maa", "label": "مَاء" },
+        { "id": "tuffaha", "label": "تُفَّاحَة" },
+        { "id": "qitta", "label": "قِطَّة" }
+      ],
+      "correct_id": "maa",
+      "hint": "نَشْرَبُهُ عِنْدَمَا نَعْطَش: مَاء"
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "سَمَكَة",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐟",
+      "options": [
+        { "id": "kalb", "label": "كَلْب" },
+        { "id": "sayyara", "label": "سَيَّارَة" },
+        { "id": "qitta", "label": "قِطَّة" },
+        { "id": "samaka", "label": "سَمَكَة" }
+      ],
+      "correct_id": "samaka",
+      "hint": "تَسْبَحُ فِي الْبَحْر: سَمَكَة"
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "prompt": "مَا هَذِهِ الصُّورَة؟",
+      "speak_text": "كَلْب",
+      "speak_lang": "ar-SA",
+      "audio_file": null,
+      "visual": "🐶",
+      "options": [
+        { "id": "qitta", "label": "قِطَّة" },
+        { "id": "kalb", "label": "كَلْب" },
+        { "id": "kitab", "label": "كِتَاب" },
+        { "id": "samaka", "label": "سَمَكَة" }
+      ],
+      "correct_id": "kalb",
+      "hint": "حَيَوَانٌ وَفِيٌّ يَنْبَح: كَلْب"
+    }
+  ]
+}

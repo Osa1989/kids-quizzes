@@ -1,0 +1,1 @@
+"""KidsLearn Hub backend package."""
